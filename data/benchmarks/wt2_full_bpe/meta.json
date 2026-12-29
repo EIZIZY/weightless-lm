@@ -1,0 +1,46 @@
+{
+  "family": "real_bpe",
+  "vocab_size": 2048,
+  "unit": "token",
+  "bytes_per_token": 3.3207541025344973,
+  "split_bytes_per_token": {
+    "train": 3.1727632134946226,
+    "val": 3.3207541025344973,
+    "test_id": 3.322207738295121,
+    "test_ood": 2.809048046699596,
+    "test_ood_shakespeare": 2.2388393856624726
+  },
+  "tokenizer": "_tokenizers/wt2_bpe2048.json",
+  "reset_on_eos": false,
+  "eos_id": null,
+  "description": "Full WikiText-2 ByteLevel BPE-2048 (trained strictly on wt2_train).",
+  "anti_cheat": "ByteLevel BPE has zero UNK; val/test/OOD never seen by tokenizer or model.",
+  "name": "wt2_full_bpe",
+  "splits": {
+    "train": {
+      "file": "train.npy",
+      "num_tokens": 3403074,
+      "sha256": "9e5b3cdc155545f69581965d017277bf10c44611a97932b2af37a019b4330e31"
+    },
+    "val": {
+      "file": "val.npy",
+      "num_tokens": 337779,
+      "sha256": "03a0f152503eff2924c0a3cb6082550b4399ce613328f292f18edc602ad29933"
+    },
+    "test_id": {
+      "file": "test_id.npy",
+      "num_tokens": 378197,
+      "sha256": "75f5aea1ca66410f6402ee66d0ac0217d3841524c080e8c2cd9273a265841349"
+    },
+    "test_ood": {
+      "file": "test_ood.npy",
+      "num_tokens": 35632,
+      "sha256": "48eed0949cc1778b1250a5a6e1f61d0b2d168f996ca9164d03ff77c2796ba0cc"
+    },
+    "test_ood_shakespeare": {
+      "file": "test_ood_shakespeare.npy",
+      "num_tokens": 44666,
+      "sha256": "c94059dd2bdb1f0d2fff2b82b6e833eedf8c3d42278300ff9ffe56fa5c959e32"
+    }
+  }
+}

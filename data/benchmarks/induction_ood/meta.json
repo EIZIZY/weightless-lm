@@ -1,0 +1,47 @@
+{
+  "family": "comp_ood",
+  "vocab_size": 162,
+  "unit": "token",
+  "bytes_per_token": 1.0,
+  "reset_on_eos": true,
+  "eos_id": 161,
+  "oracle_bpt_scored": 0.0,
+  "chance_bpt_scored": 6.0,
+  "description": "Long-range associative recall: M key-value pairs, G noise tokens, Q queries. OOD has M=12, gap G in [32,80], and 100% unseen (k,v) pairs.",
+  "anti_cheat": "Verified 0 overlap on (key, value) pairs between train and test_ood.",
+  "name": "induction_ood",
+  "splits": {
+    "train": {
+      "file": "train.npy",
+      "num_tokens": 179944,
+      "sha256": "39e86445cd574622d1b27e622d7ce8a653b27f6a69c35a11b7c2b6bb84f4d6de",
+      "eval_mask": "train_mask.npy",
+      "num_scored": 16000,
+      "mask_sha256": "a3f9e75368138768c57daf44f8f620ef625ae8f784eacca7419e6581b59a18ca"
+    },
+    "val": {
+      "file": "val.npy",
+      "num_tokens": 22558,
+      "sha256": "7c2f586efc9c18997b605a2958d007e16054ae75d72e78536d89fa34be882cca",
+      "eval_mask": "val_mask.npy",
+      "num_scored": 2000,
+      "mask_sha256": "767a466dfcc86411839e690eb83357262dc6b8c22c0d368d34a6815ca134a8fa"
+    },
+    "test_id": {
+      "file": "test_id.npy",
+      "num_tokens": 22315,
+      "sha256": "9a493795482d07330b7d58cf8ea722e1e8fc26ecd6e7bab41d7c45a4e4c80498",
+      "eval_mask": "test_id_mask.npy",
+      "num_scored": 2000,
+      "mask_sha256": "9806d75cee4da461ce7c535aa79e35f22a7360e8714d762b0bedbb6a3f72eee2"
+    },
+    "test_ood": {
+      "file": "test_ood.npy",
+      "num_tokens": 73687,
+      "sha256": "f2ad06a508be7a5a0c65cc5786e23f3ed1ddfb72b623564935f5a3a3a403382b",
+      "eval_mask": "test_ood_mask.npy",
+      "num_scored": 3200,
+      "mask_sha256": "273125d83dc3731dee96abbe25efe38dc4c6ad2b110e449aff93a4c9ca100997"
+    }
+  }
+}

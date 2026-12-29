@@ -1,0 +1,54 @@
+{
+  "family": "comp_ood",
+  "vocab_size": 29,
+  "unit": "char",
+  "bytes_per_token": 1.0,
+  "reset_on_eos": true,
+  "eos_id": 28,
+  "oracle_bpt_scored": 0.0,
+  "subtasks": {
+    "1": "heldout_tag_seen_stem",
+    "2": "novel_stem"
+  },
+  "description": "Character-level phonological inflection (plural/past/prog/agent with consonant doubling & +es rules). OOD tests both held-out tags and 100% novel stems.",
+  "anti_cheat": "Verified 0 overlap on (stem, tag) pairs and 0 overlap on novel stems between train and test_ood.",
+  "name": "morph_ood",
+  "splits": {
+    "train": {
+      "file": "train.npy",
+      "num_tokens": 176520,
+      "sha256": "6af5516ddded8c609e2e86952913db4d195862072d6654df4a22bf066050c911",
+      "eval_mask": "train_mask.npy",
+      "num_scored": 76680,
+      "mask_sha256": "57f4de192069fa35c758cdb76f809ccd0d4c52e2da38a7059f3d7c9a02f80c3e",
+      "subtask_file": "train_subtask.npy"
+    },
+    "val": {
+      "file": "val.npy",
+      "num_tokens": 9824,
+      "sha256": "467776ef711c6b179c4214b110bdf86b64119e71341774f0a8226ff68949a1c5",
+      "eval_mask": "val_mask.npy",
+      "num_scored": 4192,
+      "mask_sha256": "7bacf6fca77ff197186195ef0d2da00344301f910a6c93202685df6f0e3da391",
+      "subtask_file": "val_subtask.npy"
+    },
+    "test_id": {
+      "file": "test_id.npy",
+      "num_tokens": 13256,
+      "sha256": "1c73b785cdba2ee107db5d7c16add96544dfee1b6d6baf3a73e9d3ce4a50645d",
+      "eval_mask": "test_id_mask.npy",
+      "num_scored": 5704,
+      "mask_sha256": "ea7980c5c6c1825a2e99f8cf4068930f5b86afe79c3b3d46f7cd6370513ac010",
+      "subtask_file": "test_id_subtask.npy"
+    },
+    "test_ood": {
+      "file": "test_ood.npy",
+      "num_tokens": 20968,
+      "sha256": "7f6162ee78ea41cd0266f16eda456581c3075dbce3d3e08a3a79f6f146d5b11e",
+      "eval_mask": "test_ood_mask.npy",
+      "num_scored": 9224,
+      "mask_sha256": "cfe6d241d534d0034c7666f0e8d95f73af701d8c5c57d033614eaa55e3f87e5e",
+      "subtask_file": "test_ood_subtask.npy"
+    }
+  }
+}

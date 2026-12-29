@@ -1,0 +1,105 @@
+{
+  "model": "tx_tiny",
+  "arch": {
+    "d_model": 48,
+    "n_layers": 4,
+    "n_heads": 4,
+    "d_ff": 112
+  },
+  "params": 103200,
+  "state_bytes_fp32": 412800,
+  "state_bytes_bf16": 206400,
+  "steps": 800,
+  "ctx_len": 32,
+  "batch_size": 64,
+  "lr": 0.003,
+  "train_time_s": 46.267,
+  "final_train_bpt": 0.52466,
+  "splits": {
+    "val": {
+      "num_tokens": 9823,
+      "bpt": 0.476593,
+      "bpb": 0.476593,
+      "ppl": 1.3915,
+      "top1": 0.859208,
+      "top5": 0.970783,
+      "max_prob_sum_err": 4.441e-16,
+      "eval_time_s": 0.1407,
+      "tok_per_s": 69815.2,
+      "peak_rss_mb": 430.8,
+      "scored_count": 4192,
+      "scored_bpt": 0.001106,
+      "scored_ppl": 1.0008,
+      "scored_top1": 1.0,
+      "scored_top5": 1.0,
+      "subtasks": {
+        "heldout_tag_seen_stem": {
+          "count": 4192,
+          "bpt": 0.001106,
+          "ppl": 1.0008,
+          "top1": 1.0,
+          "top5": 1.0
+        }
+      }
+    },
+    "test_id": {
+      "num_tokens": 13255,
+      "bpt": 0.466019,
+      "bpb": 0.466019,
+      "ppl": 1.3813,
+      "top1": 0.86126,
+      "top5": 0.974651,
+      "max_prob_sum_err": 4.441e-16,
+      "eval_time_s": 0.1784,
+      "tok_per_s": 74299.3,
+      "peak_rss_mb": 430.8,
+      "scored_count": 5704,
+      "scored_bpt": 0.000987,
+      "scored_ppl": 1.0007,
+      "scored_top1": 1.0,
+      "scored_top5": 1.0,
+      "subtasks": {
+        "heldout_tag_seen_stem": {
+          "count": 5704,
+          "bpt": 0.000987,
+          "ppl": 1.0007,
+          "top1": 1.0,
+          "top5": 1.0
+        }
+      }
+    },
+    "test_ood": {
+      "num_tokens": 20967,
+      "bpt": 1.473431,
+      "bpb": 1.473431,
+      "ppl": 2.7768,
+      "top1": 0.763104,
+      "top5": 0.916106,
+      "max_prob_sum_err": 4.441e-16,
+      "eval_time_s": 0.2757,
+      "tok_per_s": 76050.1,
+      "peak_rss_mb": 430.8,
+      "scored_count": 9224,
+      "scored_bpt": 0.0029,
+      "scored_ppl": 1.002,
+      "scored_top1": 1.0,
+      "scored_top5": 1.0,
+      "subtasks": {
+        "heldout_tag_seen_stem": {
+          "count": 3208,
+          "bpt": 0.001169,
+          "ppl": 1.0008,
+          "top1": 1.0,
+          "top5": 1.0
+        },
+        "novel_stem": {
+          "count": 6016,
+          "bpt": 0.003822,
+          "ppl": 1.0027,
+          "top1": 1.0,
+          "top5": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "model": "tx_small",
+  "arch": {
+    "d_model": 96,
+    "n_layers": 4,
+    "n_heads": 4,
+    "d_ff": 256
+  },
+  "params": 447360,
+  "state_bytes_fp32": 1789440,
+  "state_bytes_bf16": 894720,
+  "steps": 600,
+  "ctx_len": 96,
+  "batch_size": 24,
+  "lr": 0.002,
+  "train_time_s": 30.142,
+  "final_train_bpt": 2.4058,
+  "splits": {
+    "val": {
+      "num_tokens": 14136,
+      "bpt": 2.166466,
+      "bpb": 2.166466,
+      "ppl": 4.4892,
+      "top1": 0.444468,
+      "top5": 0.87599,
+      "max_prob_sum_err": 4.441e-16,
+      "eval_time_s": 0.3502,
+      "tok_per_s": 40365.5,
+      "peak_rss_mb": 425.57,
+      "scored_count": 4497,
+      "scored_bpt": 1.06393,
+      "scored_ppl": 2.0906,
+      "scored_top1": 0.874138,
+      "scored_top5": 0.913053,
+      "subtasks": {
+        "dyck4_close": {
+          "count": 3997,
+          "bpt": 0.673772,
+          "ppl": 1.5952,
+          "top1": 0.979985,
+          "top5": 0.996247
+        },
+        "sv_agreement": {
+          "count": 500,
+          "bpt": 4.182849,
+          "ppl": 18.162,
+          "top1": 0.028,
+          "top5": 0.248
+        }
+      }
+    },
+    "test_id": {
+      "num_tokens": 14141,
+      "bpt": 2.172311,
+      "bpb": 2.172311,
+      "ppl": 4.5074,
+      "top1": 0.44127,
+      "top5": 0.873913,
+      "max_prob_sum_err": 4.441e-16,
+      "eval_time_s": 0.3286,
+      "tok_per_s": 43034.1,
+      "peak_rss_mb": 425.57,
+      "scored_count": 4477,
+      "scored_bpt": 1.064851,
+      "scored_ppl": 2.092,
+      "scored_top1": 0.871789,
+      "scored_top5": 0.912888,
+      "subtasks": {
+        "dyck4_close": {
+          "count": 3977,
+          "bpt": 0.678379,
+          "ppl": 1.6003,
+          "top1": 0.977621,
+          "top5": 0.996731
+        },
+        "sv_agreement": {
+          "count": 500,
+          "bpt": 4.138848,
+          "ppl": 17.6164,
+          "top1": 0.03,
+          "top5": 0.246
+        }
+      }
+    },
+    "test_ood": {
+      "num_tokens": 53664,
+      "bpt": 3.13028,
+      "bpb": 3.13028,
+      "ppl": 8.756,
+      "top1": 0.333799,
+      "top5": 0.789747,
+      "max_prob_sum_err": 5.551e-16,
+      "eval_time_s": 0.8852,
+      "tok_per_s": 60623.6,
+      "peak_rss_mb": 430.48,
+      "scored_count": 17684,
+      "scored_bpt": 1.287392,
+      "scored_ppl": 2.4409,
+      "scored_top1": 0.780819,
+      "scored_top5": 0.906469,
+      "subtasks": {
+        "dyck4_close": {
+          "count": 16884,
+          "bpt": 1.20378,
+          "ppl": 2.3034,
+          "top1": 0.810649,
+          "top5": 0.919687
+        },
+        "sv_agreement": {
+          "count": 800,
+          "bpt": 3.05202,
+          "ppl": 8.2937,
+          "top1": 0.15125,
+          "top5": 0.6275
+        }
+      }
+    }
+  }
+}

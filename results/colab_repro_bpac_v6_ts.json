@@ -1,0 +1,101 @@
+[
+  {
+    "mode": "bpac_t1",
+    "purity_tier": "Tier 1 (Pure Boolean LUT Circuit, 0 floats, 0 counters at inference)",
+    "train_time_s": 30.5846,
+    "state_bytes": 112781,
+    "causality_ok": true,
+    "roundtrip_ok": true,
+    "diag": {
+      "n_internal_nodes": 255,
+      "n_l1": 64,
+      "n_l2": 127,
+      "lut": 4,
+      "dyn_pins": true,
+      "stack_pairs": 0,
+      "latch_active": true,
+      "bpac_passes": 4
+    },
+    "splits": {
+      "val": {
+        "num_tokens": 102399,
+        "bpt": 2.884004,
+        "ppl": 7.382,
+        "top1": 0.404184,
+        "top5": 0.794803,
+        "max_prob_sum_err": 4.219e-15,
+        "min_prob": 1e-12,
+        "eval_time_s": 7.4855,
+        "tok_per_s": 13679.7,
+        "bpb": 2.884004
+      },
+      "test_id": {
+        "num_tokens": 102399,
+        "bpt": 2.89365,
+        "ppl": 7.4315,
+        "top1": 0.401732,
+        "top5": 0.790682,
+        "max_prob_sum_err": 4.219e-15,
+        "min_prob": 1e-12,
+        "eval_time_s": 6.5624,
+        "tok_per_s": 15604.0,
+        "bpb": 2.89365
+      },
+      "test_ood": {
+        "num_tokens": 99999,
+        "bpt": 4.907072,
+        "ppl": 30.0038,
+        "top1": 0.264203,
+        "top5": 0.599776,
+        "max_prob_sum_err": 4.108e-15,
+        "min_prob": 1e-12,
+        "eval_time_s": 7.1818,
+        "tok_per_s": 13923.9,
+        "bpb": 4.907072
+      },
+      "test_ood_shakespeare": {
+        "num_tokens": 99999,
+        "bpt": 4.206821,
+        "ppl": 18.4663,
+        "top1": 0.276633,
+        "top5": 0.612076,
+        "max_prob_sum_err": 3.997e-15,
+        "min_prob": 1e-12,
+        "eval_time_s": 6.2436,
+        "tok_per_s": 16016.3,
+        "bpb": 4.206821
+      },
+      "test_ood_alice": {
+        "num_tokens": 99999,
+        "bpt": 3.914112,
+        "ppl": 15.0753,
+        "top1": 0.308883,
+        "top5": 0.649236,
+        "max_prob_sum_err": 4.108e-15,
+        "min_prob": 1e-12,
+        "eval_time_s": 7.1989,
+        "tok_per_s": 13890.8,
+        "bpb": 3.914112
+      }
+    },
+    "disk_state_bytes": 112781,
+    "wall_time_s": 65.2777,
+    "peak_rss_mb": 6294.98,
+    "bench": "ts_byte",
+    "vocab_size": 256,
+    "extra_args": [
+      "--lut4",
+      "--bpac-dyn",
+      "--n-l1",
+      "64",
+      "--n-l2",
+      "127",
+      "--bpac-passes",
+      "4",
+      "--trials",
+      "16",
+      "--max-samples",
+      "16000"
+    ]
+  }
+]

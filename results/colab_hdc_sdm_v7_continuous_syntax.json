@@ -1,0 +1,55 @@
+{
+  "mode": "hdc_sdm",
+  "purity_tier": "Tier 2 (Pure Weightless Discrete/Count, 0 float weights, 0 backprop)",
+  "train_time_s": 1.1242,
+  "state_bytes": 1144085,
+  "causality_ok": true,
+  "roundtrip_ok": true,
+  "diag": {
+    "stack_pairs": 0,
+    "mux_latches": 3,
+    "cursor_trigs": 0,
+    "K_local": 14,
+    "K_wide": 32,
+    "K_pair": 26,
+    "bma_mix": true,
+    "holo_hit": 0,
+    "holo_tot": 0,
+    "n_sh_probes": 8,
+    "n_cls_views": 16
+  },
+  "splits": {
+    "test_ood": {
+      "num_tokens": 53664,
+      "bpt": 3.194419,
+      "ppl": 9.1541,
+      "top1": 0.31755,
+      "top5": 0.799717,
+      "max_prob_sum_err": 8.882e-16,
+      "min_prob": 1.662e-08,
+      "eval_time_s": 0.322,
+      "tok_per_s": 166679.4,
+      "scored_count": 17684,
+      "scored_bpt": 2.127039,
+      "scored_ppl": 4.3682,
+      "scored_top1": 0.623784,
+      "scored_top5": 0.769057,
+      "subtasks": {
+        "1": {
+          "count": 16884,
+          "bpt": 2.025647,
+          "ppl": 4.0717,
+          "top1": 0.652985,
+          "top5": 0.793592
+        },
+        "2": {
+          "count": 800,
+          "bpt": 4.266906,
+          "ppl": 19.2516,
+          "top1": 0.0075,
+          "top5": 0.25125
+        }
+      }
+    }
+  }
+}

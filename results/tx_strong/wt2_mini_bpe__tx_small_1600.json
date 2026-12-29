@@ -1,0 +1,113 @@
+{
+  "model": "tx_small",
+  "arch": {
+    "d_model": 112,
+    "n_layers": 3,
+    "n_heads": 4,
+    "d_ff": 288
+  },
+  "params": 670992,
+  "state_bytes_fp32": 2683968,
+  "state_bytes_bf16": 1341984,
+  "steps": 1600,
+  "best_step": 1600,
+  "ctx_len": 96,
+  "batch_size": 24,
+  "lr": 0.002,
+  "dropout": 0.2,
+  "wd": 0.1,
+  "train_time_s": 399.243,
+  "final_train_bpt": 5.55862,
+  "val_curve": [
+    {
+      "step": 200,
+      "bpt": 7.770122,
+      "top1": 0.109797
+    },
+    {
+      "step": 400,
+      "bpt": 7.15921,
+      "top1": 0.147452
+    },
+    {
+      "step": 600,
+      "bpt": 6.905684,
+      "top1": 0.164773
+    },
+    {
+      "step": 800,
+      "bpt": 6.761081,
+      "top1": 0.178894
+    },
+    {
+      "step": 1000,
+      "bpt": 6.662319,
+      "top1": 0.18404
+    },
+    {
+      "step": 1200,
+      "bpt": 6.580698,
+      "top1": 0.191164
+    },
+    {
+      "step": 1400,
+      "bpt": 6.558407,
+      "top1": 0.194929
+    },
+    {
+      "step": 1600,
+      "bpt": 6.545096,
+      "top1": 0.195619
+    }
+  ],
+  "splits": {
+    "val": {
+      "num_tokens": 31868,
+      "bpt": 6.545096,
+      "bpb": 2.034923,
+      "ppl": 93.3835,
+      "top1": 0.195619,
+      "top5": 0.40241,
+      "max_prob_sum_err": 7.772e-16,
+      "eval_time_s": 1.8437,
+      "tok_per_s": 17284.8,
+      "peak_rss_mb": 625.14
+    },
+    "test_id": {
+      "num_tokens": 31316,
+      "bpt": 6.654605,
+      "bpb": 2.033312,
+      "ppl": 100.7478,
+      "top1": 0.191148,
+      "top5": 0.393058,
+      "max_prob_sum_err": 6.661e-16,
+      "eval_time_s": 1.8498,
+      "tok_per_s": 16929.4,
+      "peak_rss_mb": 625.14
+    },
+    "test_ood": {
+      "num_tokens": 35631,
+      "bpt": 9.865554,
+      "bpb": 3.512063,
+      "ppl": 932.8838,
+      "top1": 0.085263,
+      "top5": 0.207712,
+      "max_prob_sum_err": 6.661e-16,
+      "eval_time_s": 1.9844,
+      "tok_per_s": 17955.6,
+      "peak_rss_mb": 625.14
+    },
+    "test_ood_shakespeare": {
+      "num_tokens": 44665,
+      "bpt": 13.26628,
+      "bpb": 5.925517,
+      "ppl": 9852.5419,
+      "top1": 0.036785,
+      "top5": 0.11331,
+      "max_prob_sum_err": 8.882e-16,
+      "eval_time_s": 2.6532,
+      "tok_per_s": 16834.4,
+      "peak_rss_mb": 625.14
+    }
+  }
+}

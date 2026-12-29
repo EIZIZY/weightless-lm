@@ -1,0 +1,45 @@
+{
+  "model": "tx_2m_long",
+  "params": 1886560,
+  "state_bytes_fp16": 3773120,
+  "ctx_len": 256,
+  "train_time_s": 63.78,
+  "val_id": {
+    "scored_count": 1000,
+    "scored_bpt": 7.98136,
+    "scored_top1": 0.029,
+    "eval_s": 2.82
+  },
+  "gaps": {
+    "128": {
+      "scored_count": 800,
+      "scored_bpt": 10.25505,
+      "scored_top1": 0.0013,
+      "eval_s": 3.8
+    },
+    "256": {
+      "scored_count": 800,
+      "scored_bpt": 12.91633,
+      "scored_top1": 0.0013,
+      "eval_s": 2.09
+    },
+    "512": {
+      "scored_count": 800,
+      "scored_bpt": 12.85954,
+      "scored_top1": 0.0075,
+      "eval_s": 2.13
+    },
+    "1024": {
+      "scored_count": 400,
+      "scored_bpt": 13.08703,
+      "scored_top1": 0.0,
+      "eval_s": 1.07
+    },
+    "2048": {
+      "scored_count": 400,
+      "scored_bpt": 12.97273,
+      "scored_top1": 0.0,
+      "eval_s": 1.07
+    }
+  }
+}

@@ -1,0 +1,216 @@
+[
+  {
+    "tag": "wt103_50m_bpe_25mb_w4k",
+    "model": "ec_bpac_v4",
+    "train": "bpe_train_50m",
+    "V": 4096,
+    "order": 4,
+    "max_state_bytes": 25000000,
+    "state_bytes": 24470920,
+    "state_mb": 23.337,
+    "evicted_nodes": 20953632,
+    "train_time_s": 503.8299,
+    "peak_rss_mb": 445.97,
+    "splits": {
+      "val": {
+        "num_tokens": 29784,
+        "bpt": 5.631383,
+        "ppl": 49.5696,
+        "top1": 0.32645,
+        "top5": 0.531997,
+        "min_prob": 9.537e-07,
+        "max_prob_sum_err": 0.0,
+        "train_time_s": 0.0,
+        "eval_time_s": 30.6534,
+        "tok_per_s": 971.6,
+        "state_bytes": 24470920,
+        "evicted_nodes": 20953632,
+        "peak_rss_mb": 58.59,
+        "meta": {
+          "hazard_active": false,
+          "router_lut4": true,
+          "router_bytes": 1826,
+          "stack_pairs": 0,
+          "n_latches": 0
+        },
+        "bpb": 1.637997
+      },
+      "test_id": {
+        "num_tokens": 29035,
+        "bpt": 5.639214,
+        "ppl": 49.8394,
+        "top1": 0.320234,
+        "top5": 0.523919,
+        "min_prob": 9.537e-07,
+        "max_prob_sum_err": 0.0,
+        "train_time_s": 0.0,
+        "eval_time_s": 33.1617,
+        "tok_per_s": 875.6,
+        "state_bytes": 24470920,
+        "evicted_nodes": 20953632,
+        "peak_rss_mb": 58.46,
+        "meta": {
+          "hazard_active": false,
+          "router_lut4": true,
+          "router_bytes": 1826,
+          "stack_pairs": 0,
+          "n_latches": 0
+        },
+        "bpb": 1.599024
+      },
+      "ood_ts": {
+        "num_tokens": 33426,
+        "bpt": 7.496692,
+        "ppl": 180.6047,
+        "top1": 0.241758,
+        "top5": 0.41004,
+        "min_prob": 9.537e-07,
+        "max_prob_sum_err": 0.0,
+        "train_time_s": 0.0,
+        "eval_time_s": 37.4812,
+        "tok_per_s": 891.8,
+        "state_bytes": 24470920,
+        "evicted_nodes": 20953632,
+        "peak_rss_mb": 58.58,
+        "meta": {
+          "hazard_active": false,
+          "router_lut4": true,
+          "router_bytes": 1826,
+          "stack_pairs": 0,
+          "n_latches": 0
+        },
+        "bpb": 2.447188
+      },
+      "ood_sh": {
+        "num_tokens": 42632,
+        "bpt": 8.617515,
+        "ppl": 392.763,
+        "top1": 0.242752,
+        "top5": 0.366579,
+        "min_prob": 9.537e-07,
+        "max_prob_sum_err": 0.0,
+        "train_time_s": 0.0,
+        "eval_time_s": 48.6615,
+        "tok_per_s": 876.1,
+        "state_bytes": 24470920,
+        "evicted_nodes": 20953632,
+        "peak_rss_mb": 58.58,
+        "meta": {
+          "hazard_active": false,
+          "router_lut4": true,
+          "router_bytes": 1826,
+          "stack_pairs": 0,
+          "n_latches": 0
+        },
+        "bpb": 3.587791
+      }
+    }
+  },
+  {
+    "tag": "wt103_50m_bpe_80mb_w4k",
+    "model": "ec_bpac_v4",
+    "train": "bpe_train_50m",
+    "V": 4096,
+    "order": 4,
+    "max_state_bytes": 80000000,
+    "state_bytes": 71615718,
+    "state_mb": 68.298,
+    "evicted_nodes": 17059216,
+    "train_time_s": 343.4678,
+    "peak_rss_mb": 615.17,
+    "splits": {
+      "val": {
+        "num_tokens": 29784,
+        "bpt": 5.499653,
+        "ppl": 45.2439,
+        "top1": 0.344077,
+        "top5": 0.555365,
+        "min_prob": 9.537e-07,
+        "max_prob_sum_err": 0.0,
+        "train_time_s": 0.0,
+        "eval_time_s": 26.5833,
+        "tok_per_s": 1120.4,
+        "state_bytes": 71615718,
+        "evicted_nodes": 17059216,
+        "peak_rss_mb": 165.51,
+        "meta": {
+          "hazard_active": false,
+          "router_lut4": true,
+          "router_bytes": 1826,
+          "stack_pairs": 0,
+          "n_latches": 0
+        },
+        "bpb": 1.59968
+      },
+      "test_id": {
+        "num_tokens": 29035,
+        "bpt": 5.472502,
+        "ppl": 44.4004,
+        "top1": 0.342001,
+        "top5": 0.552368,
+        "min_prob": 9.537e-07,
+        "max_prob_sum_err": 0.0,
+        "train_time_s": 0.0,
+        "eval_time_s": 25.2887,
+        "tok_per_s": 1148.1,
+        "state_bytes": 71615718,
+        "evicted_nodes": 17059216,
+        "peak_rss_mb": 165.51,
+        "meta": {
+          "hazard_active": false,
+          "router_lut4": true,
+          "router_bytes": 1826,
+          "stack_pairs": 0,
+          "n_latches": 0
+        },
+        "bpb": 1.551752
+      },
+      "ood_ts": {
+        "num_tokens": 33426,
+        "bpt": 7.502762,
+        "ppl": 181.3663,
+        "top1": 0.243882,
+        "top5": 0.421049,
+        "min_prob": 9.537e-07,
+        "max_prob_sum_err": 0.0,
+        "train_time_s": 0.0,
+        "eval_time_s": 28.886,
+        "tok_per_s": 1157.2,
+        "state_bytes": 71615718,
+        "evicted_nodes": 17059216,
+        "peak_rss_mb": 165.63,
+        "meta": {
+          "hazard_active": false,
+          "router_lut4": true,
+          "router_bytes": 1826,
+          "stack_pairs": 0,
+          "n_latches": 0
+        },
+        "bpb": 2.44917
+      },
+      "ood_sh": {
+        "num_tokens": 42632,
+        "bpt": 8.641914,
+        "ppl": 399.4619,
+        "top1": 0.243737,
+        "top5": 0.37432,
+        "min_prob": 9.537e-07,
+        "max_prob_sum_err": 0.0,
+        "train_time_s": 0.0,
+        "eval_time_s": 36.3759,
+        "tok_per_s": 1172.0,
+        "state_bytes": 71615718,
+        "evicted_nodes": 17059216,
+        "peak_rss_mb": 165.51,
+        "meta": {
+          "hazard_active": false,
+          "router_lut4": true,
+          "router_bytes": 1826,
+          "stack_pairs": 0,
+          "n_latches": 0
+        },
+        "bpb": 3.597949
+      }
+    }
+  }
+]

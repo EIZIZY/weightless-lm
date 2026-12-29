@@ -1,0 +1,26 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Raw and derived binary datasets (rebuilt via benchmarks/build_data.py)
+data/raw/
+data/colab_wt103/
+data/benchmarks/*/*.npy
+
+# Compiled binaries
+baselines/stat_baselines
+src/ec_fcam/ec_fcam
+src/ec_bpac/ec_bpac
+src/hdc_blt/hdc_blt
+src/hdc_blt_v7/hdc_blt_v7
+
+# Temporary checkpoints and scratch dumps
+results/ec_fcam_models_*/
+results/ec_fcam_tmp*/
+results/hdc_blt_tmp*/
+*.ecf
+*.ecbp
+*.state
+*.bin

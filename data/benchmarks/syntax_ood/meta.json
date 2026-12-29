@@ -1,0 +1,53 @@
+{
+  "family": "comp_ood",
+  "vocab_size": 43,
+  "unit": "token",
+  "bytes_per_token": 1.0,
+  "reset_on_eos": true,
+  "eos_id": 42,
+  "subtasks": {
+    "1": "dyck4_close",
+    "2": "sv_agreement"
+  },
+  "description": "Dyck-4 nested brackets (OOD depth 5-8 vs train 1-4) + S-V agreement with 70% opposite-number attractors (OOD 5-10 vs train 1-4 distractors).",
+  "anti_cheat": "OOD strictly exceeds max training depth (Dyck) and max distractor count (agreement).",
+  "name": "syntax_ood",
+  "splits": {
+    "train": {
+      "file": "train.npy",
+      "num_tokens": 113274,
+      "sha256": "81b80698f7f1f29a3a5f1e64e8a0781b80cb1e63b82582ce4eb8d9f2b4fd8022",
+      "eval_mask": "train_mask.npy",
+      "num_scored": 36142,
+      "mask_sha256": "8803af1311a5aa3742533eaf484d3b58104596802bd2d900f380c5d17e4d604c",
+      "subtask_file": "train_subtask.npy"
+    },
+    "val": {
+      "file": "val.npy",
+      "num_tokens": 14137,
+      "sha256": "e29cae14b0e0124fc469c9733062b1b83513300d087f6777ff0386057840fb51",
+      "eval_mask": "val_mask.npy",
+      "num_scored": 4497,
+      "mask_sha256": "c863dfa39ab673df4c697326653601c61f770403bc2037f54e1d0391d236c2b0",
+      "subtask_file": "val_subtask.npy"
+    },
+    "test_id": {
+      "file": "test_id.npy",
+      "num_tokens": 14142,
+      "sha256": "5db3efdde3b448e24156d0ccfcb490156f4f5f0d9d9fbc0775d058f813ab34f3",
+      "eval_mask": "test_id_mask.npy",
+      "num_scored": 4477,
+      "mask_sha256": "8aafef36f95162680ba88d000173bfef44e1e086f9d03839ed9bbc9166db93b7",
+      "subtask_file": "test_id_subtask.npy"
+    },
+    "test_ood": {
+      "file": "test_ood.npy",
+      "num_tokens": 53665,
+      "sha256": "309c265ff79131374424451aed661a0f871734f0f17dedf3fd2ead58d981f27d",
+      "eval_mask": "test_ood_mask.npy",
+      "num_scored": 17684,
+      "mask_sha256": "03049e9b0323bbe469e72b48e2d3255de9ca11be9550e44cbf08e980a71d24cc",
+      "subtask_file": "test_ood_subtask.npy"
+    }
+  }
+}

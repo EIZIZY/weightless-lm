@@ -1,0 +1,46 @@
+{
+  "family": "real_bpe",
+  "vocab_size": 2048,
+  "unit": "token",
+  "bytes_per_token": 3.8155341656342325,
+  "split_bytes_per_token": {
+    "train": 3.8450619479233747,
+    "val": 3.8155341656342325,
+    "test_id": 3.8130143249009447,
+    "test_ood": 2.133245242002515,
+    "test_ood_shakespeare": 2.303139178700569
+  },
+  "tokenizer": "_tokenizers/ts_bpe2048.json",
+  "reset_on_eos": false,
+  "eos_id": null,
+  "description": "TinyStories (2MB train, 200KB val/test) ByteLevel BPE-2048; OOD=WT2/Shakespeare.",
+  "anti_cheat": "Story-level dedup + tokenizer trained strictly on ts_train.",
+  "name": "ts_bpe",
+  "splits": {
+    "train": {
+      "file": "train.npy",
+      "num_tokens": 520195,
+      "sha256": "af4f380184f923053350b8397374885cac0c3723f0fd216a9a1e1b2b8355486b"
+    },
+    "val": {
+      "file": "val.npy",
+      "num_tokens": 52465,
+      "sha256": "1220f8c2e34541eeebf100087cd22018886481129ae3bbf625ffdc927dd11898"
+    },
+    "test_id": {
+      "file": "test_id.npy",
+      "num_tokens": 52496,
+      "sha256": "87ed3d7fcfda4c0bebe382062494e9924c98ba06b5c61b3e93ccafae46899f24"
+    },
+    "test_ood": {
+      "file": "test_ood.npy",
+      "num_tokens": 46921,
+      "sha256": "983d7e5a2d66587a2d6af695780f5123534261e92419c05301e5336290aa0243"
+    },
+    "test_ood_shakespeare": {
+      "file": "test_ood_shakespeare.npy",
+      "num_tokens": 43419,
+      "sha256": "7513993d86ea13e0a5aea47efd2d81732b5b1ee4a5a1c2cfff260b6c90217723"
+    }
+  }
+}

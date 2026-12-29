@@ -1,0 +1,31 @@
+{
+  "model": "ec_bpac_v4",
+  "state_bytes": 3408767,
+  "gaps": {
+    "128": {
+      "scored_bpt": 0.000224,
+      "scored_top1": 1.0,
+      "tok_per_s": 21396.8
+    },
+    "256": {
+      "scored_bpt": 0.000224,
+      "scored_top1": 1.0,
+      "tok_per_s": 20833.9
+    },
+    "512": {
+      "scored_bpt": 0.000225,
+      "scored_top1": 1.0,
+      "tok_per_s": 16178.0
+    },
+    "1024": {
+      "scored_bpt": 0.000225,
+      "scored_top1": 1.0,
+      "tok_per_s": 21581.3
+    },
+    "2048": {
+      "scored_bpt": 0.000225,
+      "scored_top1": 1.0,
+      "tok_per_s": 18579.0
+    }
+  }
+}

@@ -1,0 +1,91 @@
+[
+  {
+    "mode": "hdc_sdm",
+    "purity_tier": "Tier 2 (Pure Weightless Discrete/Count, 0 float weights, 0 backprop)",
+    "train_time_s": 4.4123,
+    "state_bytes": 3360678,
+    "causality_ok": true,
+    "diag": {
+      "stack_pairs": 0,
+      "mux_latches": 6,
+      "cursor_trigs": 0,
+      "K_local": 24,
+      "K_wide": 145,
+      "K_pair": 145,
+      "holo_hit": 2372,
+      "holo_tot": 159441,
+      "n_sh_probes": 8,
+      "n_cls_views": 16
+    },
+    "splits": {
+      "val": {
+        "num_tokens": 22557,
+        "bpt": 6.23497,
+        "ppl": 75.3205,
+        "top1": 0.087733,
+        "top5": 0.204947,
+        "max_prob_sum_err": 1.11e-15,
+        "min_prob": 2.347e-08,
+        "eval_time_s": 0.2721,
+        "tok_per_s": 82895.3,
+        "scored_count": 2000,
+        "scored_bpt": 6.827778,
+        "scored_ppl": 113.5968,
+        "scored_top1": 0.024,
+        "scored_top5": 0.153,
+        "bpb": 6.23497
+      },
+      "test_id": {
+        "num_tokens": 22314,
+        "bpt": 6.237615,
+        "ppl": 75.4587,
+        "top1": 0.091602,
+        "top5": 0.20691,
+        "max_prob_sum_err": 8.882e-16,
+        "min_prob": 2.209e-08,
+        "eval_time_s": 0.2658,
+        "tok_per_s": 83944.9,
+        "scored_count": 2000,
+        "scored_bpt": 6.707757,
+        "scored_ppl": 104.5288,
+        "scored_top1": 0.032,
+        "scored_top5": 0.1685,
+        "bpb": 6.237615
+      },
+      "test_ood": {
+        "num_tokens": 73686,
+        "bpt": 7.026788,
+        "ppl": 130.3989,
+        "top1": 0.047445,
+        "top5": 0.138724,
+        "max_prob_sum_err": 8.882e-16,
+        "min_prob": 1.69e-08,
+        "eval_time_s": 0.8808,
+        "tok_per_s": 83658.9,
+        "scored_count": 3200,
+        "scored_bpt": 15.783285,
+        "scored_ppl": 56395.2231,
+        "scored_top1": 0.0,
+        "scored_top5": 0.0,
+        "bpb": 7.026788
+      }
+    },
+    "disk_state_bytes": 3360678,
+    "wall_time_s": 5.8495,
+    "peak_rss_mb": 221.49,
+    "bench": "induction_ood",
+    "vocab_size": 162,
+    "extra_args": [
+      "--holo",
+      "--no-cam",
+      "--min-exact",
+      "2",
+      "--min-cls",
+      "2",
+      "--min-sh",
+      "2",
+      "--max-entries",
+      "20000"
+    ]
+  }
+]

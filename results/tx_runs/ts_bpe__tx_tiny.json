@@ -1,0 +1,68 @@
+{
+  "model": "tx_tiny",
+  "arch": {
+    "d_model": 32,
+    "n_layers": 2,
+    "n_heads": 2,
+    "d_ff": 80
+  },
+  "params": 89248,
+  "state_bytes_fp32": 356992,
+  "state_bytes_bf16": 178496,
+  "steps": 400,
+  "ctx_len": 96,
+  "batch_size": 24,
+  "lr": 0.004,
+  "train_time_s": 26.408,
+  "final_train_bpt": 6.96415,
+  "splits": {
+    "val": {
+      "num_tokens": 52464,
+      "bpt": 6.923733,
+      "bpb": 1.814617,
+      "ppl": 121.4091,
+      "top1": 0.157441,
+      "top5": 0.334344,
+      "max_prob_sum_err": 6.661e-16,
+      "eval_time_s": 1.6288,
+      "tok_per_s": 32210.2,
+      "peak_rss_mb": 527.27
+    },
+    "test_id": {
+      "num_tokens": 52495,
+      "bpt": 6.960028,
+      "bpb": 1.825335,
+      "ppl": 124.5023,
+      "top1": 0.151329,
+      "top5": 0.326564,
+      "max_prob_sum_err": 8.882e-16,
+      "eval_time_s": 1.6492,
+      "tok_per_s": 31830.6,
+      "peak_rss_mb": 527.27
+    },
+    "test_ood": {
+      "num_tokens": 46920,
+      "bpt": 10.47293,
+      "bpb": 4.909389,
+      "ppl": 1421.2359,
+      "top1": 0.031373,
+      "top5": 0.091688,
+      "max_prob_sum_err": 6.661e-16,
+      "eval_time_s": 1.4568,
+      "tok_per_s": 32207.6,
+      "peak_rss_mb": 527.27
+    },
+    "test_ood_shakespeare": {
+      "num_tokens": 43418,
+      "bpt": 9.188981,
+      "bpb": 3.989764,
+      "ppl": 583.6587,
+      "top1": 0.046317,
+      "top5": 0.12177,
+      "max_prob_sum_err": 6.661e-16,
+      "eval_time_s": 1.4408,
+      "tok_per_s": 30134.6,
+      "peak_rss_mb": 527.27
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "model": "tx_small",
+  "arch": {
+    "d_model": 96,
+    "n_layers": 4,
+    "n_heads": 4,
+    "d_ff": 256
+  },
+  "params": 467808,
+  "state_bytes_fp32": 1871232,
+  "state_bytes_bf16": 935616,
+  "steps": 1600,
+  "best_step": 1600,
+  "ctx_len": 128,
+  "batch_size": 20,
+  "lr": 0.002,
+  "dropout": 0.1,
+  "wd": 0.05,
+  "train_time_s": 399.646,
+  "final_train_bpt": 1.84903,
+  "val_curve": [
+    {
+      "step": 400,
+      "bpt": 2.081642,
+      "top1": 0.554918
+    },
+    {
+      "step": 800,
+      "bpt": 1.796521,
+      "top1": 0.614795
+    },
+    {
+      "step": 1200,
+      "bpt": 1.675024,
+      "top1": 0.638508
+    },
+    {
+      "step": 1600,
+      "bpt": 1.623514,
+      "top1": 0.64742
+    }
+  ],
+  "splits": {
+    "val": {
+      "num_tokens": 102399,
+      "bpt": 1.63708,
+      "bpb": 1.63708,
+      "ppl": 3.1104,
+      "top1": 0.647868,
+      "top5": 0.902997,
+      "max_prob_sum_err": 6.661e-16,
+      "eval_time_s": 3.415,
+      "tok_per_s": 29985.1,
+      "peak_rss_mb": 616.79
+    },
+    "test_id": {
+      "num_tokens": 102399,
+      "bpt": 1.632664,
+      "bpb": 1.632664,
+      "ppl": 3.1008,
+      "top1": 0.647653,
+      "top5": 0.905067,
+      "max_prob_sum_err": 8.882e-16,
+      "eval_time_s": 3.4156,
+      "tok_per_s": 29979.8,
+      "peak_rss_mb": 616.79
+    },
+    "test_ood": {
+      "num_tokens": 99999,
+      "bpt": 5.150078,
+      "bpb": 5.150078,
+      "ppl": 35.5081,
+      "top1": 0.346603,
+      "top5": 0.657937,
+      "max_prob_sum_err": 6.661e-16,
+      "eval_time_s": 3.6899,
+      "tok_per_s": 27100.7,
+      "peak_rss_mb": 616.79
+    },
+    "test_ood_shakespeare": {
+      "num_tokens": 99999,
+      "bpt": 4.238123,
+      "bpb": 4.238123,
+      "ppl": 18.8713,
+      "top1": 0.361854,
+      "top5": 0.702287,
+      "max_prob_sum_err": 6.661e-16,
+      "eval_time_s": 3.8616,
+      "tok_per_s": 25895.7,
+      "peak_rss_mb": 616.79
+    },
+    "test_ood_alice": {
+      "num_tokens": 99999,
+      "bpt": 3.106866,
+      "bpb": 3.106866,
+      "ppl": 8.6151,
+      "top1": 0.478225,
+      "top5": 0.789998,
+      "max_prob_sum_err": 6.661e-16,
+      "eval_time_s": 3.9003,
+      "tok_per_s": 25638.8,
+      "peak_rss_mb": 616.79
+    }
+  }
+}

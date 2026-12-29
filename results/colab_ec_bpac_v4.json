@@ -1,0 +1,704 @@
+[
+  {
+    "model": "ec_bpac_v1",
+    "bench": "svo_comp",
+    "vocab_size": 201,
+    "order": 6,
+    "max_state_bytes": 0,
+    "state_bytes": 1821539,
+    "state_mb": 1.737,
+    "evicted_nodes": 0,
+    "train_time_s": 2.2052,
+    "peak_rss_mb": 6294.98,
+    "canary_max_diff": 0.0,
+    "train_log": "[EC-B-PAC] V=201 order=6 cls=(bi:16/32, rel:35*) pairs=16 stack=0 latches=0 hazard=1 router=LUT4 evicted=0\n[EC-B-PAC] saved /tmp/ec_bpac_eval/svo_comp.ecbp (1821539 bytes) in 2.20518s",
+    "splits": {
+      "val": {
+        "num_tokens": 19999,
+        "bpt": 2.822933,
+        "ppl": 7.076,
+        "top1": 0.245412,
+        "top5": 0.757388,
+        "min_prob": 9.537e-07,
+        "max_prob_sum_err": 0.0,
+        "train_time_s": 0.0,
+        "eval_time_s": 0.6407,
+        "tok_per_s": 31215.8,
+        "state_bytes": 1821539,
+        "evicted_nodes": 0,
+        "peak_rss_mb": 6294.98,
+        "scored_count": 6000,
+        "scored_bpt": 2.58451,
+        "scored_ppl": 5.9981,
+        "scored_top1": 0.198833,
+        "scored_top5": 0.8535,
+        "meta": {
+          "hazard_active": true,
+          "router_lut4": true,
+          "router_bytes": 1826,
+          "stack_pairs": 0,
+          "n_latches": 0
+        },
+        "subtasks": {
+          "1": {
+            "count": 2000,
+            "bpt": 2.377078,
+            "top1": 0.243,
+            "top5": 1.0
+          },
+          "2": {
+            "count": 2000,
+            "bpt": 3.244948,
+            "top1": 0.124,
+            "top5": 0.578
+          },
+          "3": {
+            "count": 2000,
+            "bpt": 2.131502,
+            "top1": 0.2295,
+            "top5": 0.9825
+          }
+        },
+        "bpb": 2.822933
+      },
+      "test_id": {
+        "num_tokens": 19999,
+        "bpt": 2.821008,
+        "ppl": 7.0666,
+        "top1": 0.250763,
+        "top5": 0.758688,
+        "min_prob": 9.537e-07,
+        "max_prob_sum_err": 0.0,
+        "train_time_s": 0.0,
+        "eval_time_s": 0.6559,
+        "tok_per_s": 30492.7,
+        "state_bytes": 1821539,
+        "evicted_nodes": 0,
+        "peak_rss_mb": 6294.98,
+        "scored_count": 6000,
+        "scored_bpt": 2.586203,
+        "scored_ppl": 6.0052,
+        "scored_top1": 0.204833,
+        "scored_top5": 0.861833,
+        "meta": {
+          "hazard_active": true,
+          "router_lut4": true,
+          "router_bytes": 1826,
+          "stack_pairs": 0,
+          "n_latches": 0
+        },
+        "subtasks": {
+          "1": {
+            "count": 2000,
+            "bpt": 2.388203,
+            "top1": 0.2515,
+            "top5": 1.0
+          },
+          "2": {
+            "count": 2000,
+            "bpt": 3.238054,
+            "top1": 0.1135,
+            "top5": 0.604
+          },
+          "3": {
+            "count": 2000,
+            "bpt": 2.132352,
+            "top1": 0.2495,
+            "top5": 0.9815
+          }
+        },
+        "bpb": 2.821008
+      },
+      "test_ood": {
+        "num_tokens": 29999,
+        "bpt": 3.083507,
+        "ppl": 8.4767,
+        "top1": 0.241708,
+        "top5": 0.718124,
+        "min_prob": 9.537e-07,
+        "max_prob_sum_err": 0.0,
+        "train_time_s": 0.0,
+        "eval_time_s": 1.0135,
+        "tok_per_s": 29599.3,
+        "state_bytes": 1821539,
+        "evicted_nodes": 0,
+        "peak_rss_mb": 6294.98,
+        "scored_count": 9000,
+        "scored_bpt": 2.588437,
+        "scored_ppl": 6.0145,
+        "scored_top1": 0.209444,
+        "scored_top5": 0.865444,
+        "meta": {
+          "hazard_active": true,
+          "router_lut4": true,
+          "router_bytes": 1826,
+          "stack_pairs": 0,
+          "n_latches": 0
+        },
+        "subtasks": {
+          "1": {
+            "count": 3000,
+            "bpt": 2.373546,
+            "top1": 0.248333,
+            "top5": 1.0
+          },
+          "2": {
+            "count": 3000,
+            "bpt": 3.250765,
+            "top1": 0.121667,
+            "top5": 0.608333
+          },
+          "3": {
+            "count": 3000,
+            "bpt": 2.141001,
+            "top1": 0.258333,
+            "top5": 0.988
+          }
+        },
+        "bpb": 3.083507
+      }
+    }
+  },
+  {
+    "model": "ec_bpac_v1",
+    "bench": "induction_ood",
+    "vocab_size": 162,
+    "order": 6,
+    "max_state_bytes": 0,
+    "state_bytes": 4584635,
+    "state_mb": 4.372,
+    "evicted_nodes": 0,
+    "train_time_s": 10.7462,
+    "peak_rss_mb": 6294.98,
+    "canary_max_diff": 0.0,
+    "train_log": "[EC-B-PAC] V=162 order=6 cls=(bi:16/32, rel:32) pairs=12 stack=0 latches=0 hazard=0 router=LUT4 evicted=0\n[EC-B-PAC] saved /tmp/ec_bpac_eval/induction_ood.ecbp (4584635 bytes) in 10.7462s",
+    "splits": {
+      "val": {
+        "num_tokens": 22557,
+        "bpt": 4.93622,
+        "ppl": 30.6161,
+        "top1": 0.181407,
+        "top5": 0.286164,
+        "min_prob": 9.537e-07,
+        "max_prob_sum_err": 0.0,
+        "train_time_s": 0.0,
+        "eval_time_s": 0.8059,
+        "tok_per_s": 27989.8,
+        "state_bytes": 4584635,
+        "evicted_nodes": 0,
+        "peak_rss_mb": 6294.98,
+        "scored_count": 2000,
+        "scored_bpt": 0.000225,
+        "scored_ppl": 1.0002,
+        "scored_top1": 1.0,
+        "scored_top5": 1.0,
+        "meta": {
+          "hazard_active": false,
+          "router_lut4": true,
+          "router_bytes": 1826,
+          "stack_pairs": 0,
+          "n_latches": 0
+        },
+        "bpb": 4.93622
+      },
+      "test_id": {
+        "num_tokens": 22314,
+        "bpt": 4.943001,
+        "ppl": 30.7604,
+        "top1": 0.183965,
+        "top5": 0.284799,
+        "min_prob": 9.537e-07,
+        "max_prob_sum_err": 0.0,
+        "train_time_s": 0.0,
+        "eval_time_s": 0.8123,
+        "tok_per_s": 27470.1,
+        "state_bytes": 4584635,
+        "evicted_nodes": 0,
+        "peak_rss_mb": 6294.98,
+        "scored_count": 2000,
+        "scored_bpt": 0.000225,
+        "scored_ppl": 1.0002,
+        "scored_top1": 1.0,
+        "scored_top5": 1.0,
+        "meta": {
+          "hazard_active": false,
+          "router_lut4": true,
+          "router_bytes": 1826,
+          "stack_pairs": 0,
+          "n_latches": 0
+        },
+        "bpb": 4.943001
+      },
+      "test_ood": {
+        "num_tokens": 73686,
+        "bpt": 5.463676,
+        "ppl": 44.1296,
+        "top1": 0.08828,
+        "top5": 0.184323,
+        "min_prob": 9.537e-07,
+        "max_prob_sum_err": 0.0,
+        "train_time_s": 0.0,
+        "eval_time_s": 2.6857,
+        "tok_per_s": 27436.5,
+        "state_bytes": 4584635,
+        "evicted_nodes": 0,
+        "peak_rss_mb": 6294.98,
+        "scored_count": 3200,
+        "scored_bpt": 0.000223,
+        "scored_ppl": 1.0002,
+        "scored_top1": 1.0,
+        "scored_top5": 1.0,
+        "meta": {
+          "hazard_active": false,
+          "router_lut4": true,
+          "router_bytes": 1826,
+          "stack_pairs": 0,
+          "n_latches": 0
+        },
+        "bpb": 5.463676
+      }
+    }
+  },
+  {
+    "model": "ec_bpac_v1",
+    "bench": "syntax_ood",
+    "vocab_size": 43,
+    "order": 6,
+    "max_state_bytes": 0,
+    "state_bytes": 848505,
+    "state_mb": 0.809,
+    "evicted_nodes": 0,
+    "train_time_s": 1.3635,
+    "peak_rss_mb": 6294.98,
+    "canary_max_diff": 0.0,
+    "train_log": "[EC-B-PAC] V=43 order=6 cls=(bi:16/32, rel:9*) pairs=8 stack=4 latches=1 hazard=1 router=LUT4 evicted=0\n[EC-B-PAC] saved /tmp/ec_bpac_eval/syntax_ood.ecbp (848505 bytes) in 1.3635s",
+    "splits": {
+      "val": {
+        "num_tokens": 14136,
+        "bpt": 2.574584,
+        "ppl": 5.957,
+        "top1": 0.400962,
+        "top5": 0.792728,
+        "min_prob": 1.907e-06,
+        "max_prob_sum_err": 0.0,
+        "train_time_s": 0.0,
+        "eval_time_s": 0.1756,
+        "tok_per_s": 80521.0,
+        "state_bytes": 848505,
+        "evicted_nodes": 0,
+        "peak_rss_mb": 6294.98,
+        "scored_count": 4497,
+        "scored_bpt": 1.093418,
+        "scored_ppl": 2.1338,
+        "scored_top1": 0.885702,
+        "scored_top5": 0.913276,
+        "meta": {
+          "hazard_active": true,
+          "router_lut4": true,
+          "router_bytes": 1826,
+          "stack_pairs": 4,
+          "n_latches": 1
+        },
+        "subtasks": {
+          "1": {
+            "count": 3997,
+            "bpt": 0.682723,
+            "top1": 0.994996,
+            "top5": 0.9995
+          },
+          "2": {
+            "count": 500,
+            "bpt": 4.376515,
+            "top1": 0.012,
+            "top5": 0.224
+          }
+        },
+        "bpb": 2.574584
+      },
+      "test_id": {
+        "num_tokens": 14141,
+        "bpt": 2.581177,
+        "ppl": 5.9843,
+        "top1": 0.400042,
+        "top5": 0.788417,
+        "min_prob": 1.907e-06,
+        "max_prob_sum_err": 0.0,
+        "train_time_s": 0.0,
+        "eval_time_s": 0.1709,
+        "tok_per_s": 82735.7,
+        "state_bytes": 848505,
+        "evicted_nodes": 0,
+        "peak_rss_mb": 6294.98,
+        "scored_count": 4477,
+        "scored_bpt": 1.102293,
+        "scored_ppl": 2.147,
+        "scored_top1": 0.883851,
+        "scored_top5": 0.911771,
+        "meta": {
+          "hazard_active": true,
+          "router_lut4": true,
+          "router_bytes": 1826,
+          "stack_pairs": 4,
+          "n_latches": 1
+        },
+        "subtasks": {
+          "1": {
+            "count": 3977,
+            "bpt": 0.68621,
+            "top1": 0.993965,
+            "top5": 0.999749
+          },
+          "2": {
+            "count": 500,
+            "bpt": 4.411813,
+            "top1": 0.008,
+            "top5": 0.212
+          }
+        },
+        "bpb": 2.581177
+      },
+      "test_ood": {
+        "num_tokens": 53664,
+        "bpt": 2.695276,
+        "ppl": 6.4768,
+        "top1": 0.390057,
+        "top5": 0.834451,
+        "min_prob": 1.907e-06,
+        "max_prob_sum_err": 0.0,
+        "train_time_s": 0.0,
+        "eval_time_s": 0.7435,
+        "tok_per_s": 72182.1,
+        "state_bytes": 848505,
+        "evicted_nodes": 0,
+        "peak_rss_mb": 6294.98,
+        "scored_count": 17684,
+        "scored_bpt": 0.860212,
+        "scored_ppl": 1.8153,
+        "scored_top1": 0.949955,
+        "scored_top5": 0.977211,
+        "meta": {
+          "hazard_active": true,
+          "router_lut4": true,
+          "router_bytes": 1826,
+          "stack_pairs": 4,
+          "n_latches": 1
+        },
+        "subtasks": {
+          "1": {
+            "count": 16884,
+            "bpt": 0.728938,
+            "top1": 0.99005,
+            "top5": 0.999704
+          },
+          "2": {
+            "count": 800,
+            "bpt": 3.630736,
+            "top1": 0.10375,
+            "top5": 0.5025
+          }
+        },
+        "bpb": 2.695276
+      }
+    }
+  },
+  {
+    "model": "ec_bpac_v1",
+    "bench": "morph_ood",
+    "vocab_size": 29,
+    "order": 8,
+    "max_state_bytes": 0,
+    "state_bytes": 927188,
+    "state_mb": 0.884,
+    "evicted_nodes": 0,
+    "train_time_s": 1.5853,
+    "peak_rss_mb": 6294.98,
+    "canary_max_diff": 0.0,
+    "train_log": "[EC-B-PAC] V=29 order=8 cls=(bi:16/29, rel:26*) pairs=22 stack=0 latches=2 hazard=1 router=LUT4 evicted=0\n[EC-B-PAC] saved /tmp/ec_bpac_eval/morph_ood.ecbp (927188 bytes) in 1.58534s",
+    "splits": {
+      "val": {
+        "num_tokens": 9823,
+        "bpt": 0.764112,
+        "ppl": 1.6983,
+        "top1": 0.812379,
+        "top5": 0.941464,
+        "min_prob": 9.537e-07,
+        "max_prob_sum_err": 0.0,
+        "train_time_s": 0.0,
+        "eval_time_s": 0.1457,
+        "tok_per_s": 67411.8,
+        "state_bytes": 927188,
+        "evicted_nodes": 0,
+        "peak_rss_mb": 6294.98,
+        "scored_count": 4192,
+        "scored_bpt": 0.06802,
+        "scored_ppl": 1.0483,
+        "scored_top1": 0.991412,
+        "scored_top5": 1.0,
+        "meta": {
+          "hazard_active": true,
+          "router_lut4": true,
+          "router_bytes": 1826,
+          "stack_pairs": 0,
+          "n_latches": 2
+        },
+        "subtasks": {
+          "1": {
+            "count": 4192,
+            "bpt": 0.06802,
+            "top1": 0.991412,
+            "top5": 1.0
+          }
+        },
+        "bpb": 0.764112
+      },
+      "test_id": {
+        "num_tokens": 13255,
+        "bpt": 0.73974,
+        "ppl": 1.6699,
+        "top1": 0.824745,
+        "top5": 0.943342,
+        "min_prob": 9.537e-07,
+        "max_prob_sum_err": 0.0,
+        "train_time_s": 0.0,
+        "eval_time_s": 0.2009,
+        "tok_per_s": 65987.4,
+        "state_bytes": 927188,
+        "evicted_nodes": 0,
+        "peak_rss_mb": 6294.98,
+        "scored_count": 5704,
+        "scored_bpt": 0.075888,
+        "scored_ppl": 1.054,
+        "scored_top1": 0.991585,
+        "scored_top5": 1.0,
+        "meta": {
+          "hazard_active": true,
+          "router_lut4": true,
+          "router_bytes": 1826,
+          "stack_pairs": 0,
+          "n_latches": 2
+        },
+        "subtasks": {
+          "1": {
+            "count": 5704,
+            "bpt": 0.075888,
+            "top1": 0.991585,
+            "top5": 1.0
+          }
+        },
+        "bpb": 0.73974
+      },
+      "test_ood": {
+        "num_tokens": 20967,
+        "bpt": 1.631069,
+        "ppl": 3.0974,
+        "top1": 0.720752,
+        "top5": 0.882148,
+        "min_prob": 9.537e-07,
+        "max_prob_sum_err": 0.0,
+        "train_time_s": 0.0,
+        "eval_time_s": 0.3213,
+        "tok_per_s": 65250.4,
+        "state_bytes": 927188,
+        "evicted_nodes": 0,
+        "peak_rss_mb": 6294.98,
+        "scored_count": 9224,
+        "scored_bpt": 0.117359,
+        "scored_ppl": 1.0847,
+        "scored_top1": 0.987858,
+        "scored_top5": 1.0,
+        "meta": {
+          "hazard_active": true,
+          "router_lut4": true,
+          "router_bytes": 1826,
+          "stack_pairs": 0,
+          "n_latches": 2
+        },
+        "subtasks": {
+          "1": {
+            "count": 3208,
+            "bpt": 0.078697,
+            "top1": 0.991272,
+            "top5": 1.0
+          },
+          "2": {
+            "count": 6016,
+            "bpt": 0.137975,
+            "top1": 0.986037,
+            "top5": 1.0
+          }
+        },
+        "bpb": 1.631069
+      }
+    }
+  },
+  {
+    "model": "ec_bpac_v1",
+    "bench": "wt2_mini_byte",
+    "vocab_size": 256,
+    "order": 6,
+    "max_state_bytes": 0,
+    "state_bytes": 5698480,
+    "state_mb": 5.434,
+    "evicted_nodes": 0,
+    "train_time_s": 8.2193,
+    "peak_rss_mb": 6294.98,
+    "canary_max_diff": 0.0,
+    "train_log": "[EC-B-PAC] V=256 order=6 cls=(bi:16/32, rel:32) pairs=56 stack=0 latches=0 hazard=0 router=LUT4 evicted=0\n[EC-B-PAC] saved /tmp/ec_bpac_eval/wt2_mini_byte.ecbp (5698480 bytes) in 8.21934s",
+    "splits": {
+      "val": {
+        "num_tokens": 102399,
+        "bpt": 2.234353,
+        "ppl": 4.7055,
+        "top1": 0.59358,
+        "top5": 0.838612,
+        "min_prob": 9.537e-07,
+        "max_prob_sum_err": 0.0,
+        "train_time_s": 0.0,
+        "eval_time_s": 4.8734,
+        "tok_per_s": 21011.6,
+        "state_bytes": 5698480,
+        "evicted_nodes": 0,
+        "peak_rss_mb": 6294.98,
+        "meta": {
+          "hazard_active": false,
+          "router_lut4": true,
+          "router_bytes": 1826,
+          "stack_pairs": 0,
+          "n_latches": 0
+        },
+        "bpb": 2.234353
+      },
+      "test_id": {
+        "num_tokens": 102399,
+        "bpt": 2.274053,
+        "ppl": 4.8368,
+        "top1": 0.587203,
+        "top5": 0.836942,
+        "min_prob": 9.537e-07,
+        "max_prob_sum_err": 0.0,
+        "train_time_s": 0.0,
+        "eval_time_s": 4.8918,
+        "tok_per_s": 20932.9,
+        "state_bytes": 5698480,
+        "evicted_nodes": 0,
+        "peak_rss_mb": 6294.98,
+        "meta": {
+          "hazard_active": false,
+          "router_lut4": true,
+          "router_bytes": 1826,
+          "stack_pairs": 0,
+          "n_latches": 0
+        },
+        "bpb": 2.274053
+      },
+      "test_ood": {
+        "num_tokens": 99999,
+        "bpt": 2.845075,
+        "ppl": 7.1854,
+        "top1": 0.533025,
+        "top5": 0.799268,
+        "min_prob": 9.537e-07,
+        "max_prob_sum_err": 0.0,
+        "train_time_s": 0.0,
+        "eval_time_s": 4.4481,
+        "tok_per_s": 22481.5,
+        "state_bytes": 5698480,
+        "evicted_nodes": 0,
+        "peak_rss_mb": 6294.98,
+        "meta": {
+          "hazard_active": false,
+          "router_lut4": true,
+          "router_bytes": 1826,
+          "stack_pairs": 0,
+          "n_latches": 0
+        },
+        "bpb": 2.845075
+      }
+    }
+  },
+  {
+    "model": "ec_bpac_v1",
+    "bench": "ts_byte",
+    "vocab_size": 256,
+    "order": 6,
+    "max_state_bytes": 0,
+    "state_bytes": 6587747,
+    "state_mb": 6.283,
+    "evicted_nodes": 0,
+    "train_time_s": 23.0897,
+    "peak_rss_mb": 6294.98,
+    "canary_max_diff": 0.0,
+    "train_log": "[EC-B-PAC] V=256 order=6 cls=(bi:16/32, rel:56*) pairs=22 stack=0 latches=0 hazard=0 router=LUT4 evicted=0\n[EC-B-PAC] saved /tmp/ec_bpac_eval/ts_byte.ecbp (6587747 bytes) in 23.0897s",
+    "splits": {
+      "val": {
+        "num_tokens": 102399,
+        "bpt": 1.38226,
+        "ppl": 2.6068,
+        "top1": 0.706355,
+        "top5": 0.934736,
+        "min_prob": 9.537e-07,
+        "max_prob_sum_err": 0.0,
+        "train_time_s": 0.0,
+        "eval_time_s": 5.4866,
+        "tok_per_s": 18663.3,
+        "state_bytes": 6587747,
+        "evicted_nodes": 0,
+        "peak_rss_mb": 6294.98,
+        "meta": {
+          "hazard_active": false,
+          "router_lut4": true,
+          "router_bytes": 1826,
+          "stack_pairs": 0,
+          "n_latches": 0
+        },
+        "bpb": 1.38226
+      },
+      "test_id": {
+        "num_tokens": 102399,
+        "bpt": 1.401523,
+        "ppl": 2.6418,
+        "top1": 0.706003,
+        "top5": 0.931318,
+        "min_prob": 9.537e-07,
+        "max_prob_sum_err": 0.0,
+        "train_time_s": 0.0,
+        "eval_time_s": 5.92,
+        "tok_per_s": 17297.1,
+        "state_bytes": 6587747,
+        "evicted_nodes": 0,
+        "peak_rss_mb": 6294.98,
+        "meta": {
+          "hazard_active": false,
+          "router_lut4": true,
+          "router_bytes": 1826,
+          "stack_pairs": 0,
+          "n_latches": 0
+        },
+        "bpb": 1.401523
+      },
+      "test_ood": {
+        "num_tokens": 99999,
+        "bpt": 3.584866,
+        "ppl": 11.9992,
+        "top1": 0.448114,
+        "top5": 0.733357,
+        "min_prob": 9.537e-07,
+        "max_prob_sum_err": 0.0,
+        "train_time_s": 0.0,
+        "eval_time_s": 5.3991,
+        "tok_per_s": 18521.3,
+        "state_bytes": 6587747,
+        "evicted_nodes": 0,
+        "peak_rss_mb": 6294.98,
+        "meta": {
+          "hazard_active": false,
+          "router_lut4": true,
+          "router_bytes": 1826,
+          "stack_pairs": 0,
+          "n_latches": 0
+        },
+        "bpb": 3.584866
+      }
+    }
+  }
+]

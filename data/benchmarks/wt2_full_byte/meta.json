@@ -1,0 +1,43 @@
+{
+  "family": "real_byte",
+  "vocab_size": 256,
+  "unit": "byte",
+  "bytes_per_token": 1.0,
+  "reset_on_eos": false,
+  "eos_id": null,
+  "description": "Full WikiText-2 (10.8MB train, 1.1MB val, 1.25MB test) UTF-8 bytes; OOD=TinyStories/Shakespeare/Alice.",
+  "anti_cheat": "Canonical WikiText-2 splits; OOD sets from completely separate corpora.",
+  "name": "wt2_full_byte",
+  "splits": {
+    "train": {
+      "file": "train.npy",
+      "num_tokens": 10797148,
+      "sha256": "6f5408322d54d47ebc2bb39faaaf0c54700dbc84242ca7f8df8236fe8e00902e"
+    },
+    "val": {
+      "file": "val.npy",
+      "num_tokens": 1121681,
+      "sha256": "b0eec6525900d3a081a5f24f330061296b5d8de667a8b891b9fa9aa424c5abfd"
+    },
+    "test_id": {
+      "file": "test_id.npy",
+      "num_tokens": 1256449,
+      "sha256": "954523fc69a7705c6a51f03f96d593d93a245015517adce8ea0e6a023c5eb8e8"
+    },
+    "test_ood": {
+      "file": "test_ood.npy",
+      "num_tokens": 100000,
+      "sha256": "8d0c2a036e24a20faa9de582726f4f055c1bb55875158229b3946d478a26ed83"
+    },
+    "test_ood_shakespeare": {
+      "file": "test_ood_shakespeare.npy",
+      "num_tokens": 100000,
+      "sha256": "6ccd52dc1b8369d15d2787f75424920ff82c526779f1aaa11b4712ea877d9d1a"
+    },
+    "test_ood_alice": {
+      "file": "test_ood_alice.npy",
+      "num_tokens": 100000,
+      "sha256": "e37f868e691a84672b70d95b6f30a32118aa7109b8801380914b2d942c59b0d0"
+    }
+  }
+}

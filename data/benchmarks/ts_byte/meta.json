@@ -1,0 +1,43 @@
+{
+  "family": "real_byte",
+  "vocab_size": 256,
+  "unit": "byte",
+  "bytes_per_token": 1.0,
+  "reset_on_eos": false,
+  "eos_id": null,
+  "description": "TinyStories (2MB train, 200KB val, 200KB test) deduped story-level UTF-8 bytes; OOD=WT2/Shakespeare/Alice.",
+  "anti_cheat": "Story-level MD5 dedup before split; OOD sets from unrelated domains.",
+  "name": "ts_byte",
+  "splits": {
+    "train": {
+      "file": "train.npy",
+      "num_tokens": 2000000,
+      "sha256": "535c9d1d04c4ce08d28581d52833cd9d8e1b066ef80b1772f578ca639dc2ed71"
+    },
+    "val": {
+      "file": "val.npy",
+      "num_tokens": 200000,
+      "sha256": "9c557733044d1dd2e25f14590f9c49bab8e4d5fcacbfcfc0aecbc2cb88a96f9c"
+    },
+    "test_id": {
+      "file": "test_id.npy",
+      "num_tokens": 200000,
+      "sha256": "c3f2cc4c9ebf2b8439bc7a686aa2413184e3f9973c3d69c23cd9a5143b1d5439"
+    },
+    "test_ood": {
+      "file": "test_ood.npy",
+      "num_tokens": 100000,
+      "sha256": "cb540a5e0a10c19ad672e4e352c7ed384e5865b57c213ec24453ac284bffd5c5"
+    },
+    "test_ood_shakespeare": {
+      "file": "test_ood_shakespeare.npy",
+      "num_tokens": 100000,
+      "sha256": "6ccd52dc1b8369d15d2787f75424920ff82c526779f1aaa11b4712ea877d9d1a"
+    },
+    "test_ood_alice": {
+      "file": "test_ood_alice.npy",
+      "num_tokens": 100000,
+      "sha256": "e37f868e691a84672b70d95b6f30a32118aa7109b8801380914b2d942c59b0d0"
+    }
+  }
+}

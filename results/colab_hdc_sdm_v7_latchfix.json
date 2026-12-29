@@ -1,0 +1,513 @@
+[
+  {
+    "mode": "hdc_sdm",
+    "purity_tier": "Tier 2 (Pure Weightless Discrete/Count, 0 float weights, 0 backprop)",
+    "train_time_s": 1.5089,
+    "state_bytes": 921122,
+    "causality_ok": true,
+    "roundtrip_ok": true,
+    "diag": {
+      "stack_pairs": 0,
+      "mux_latches": 6,
+      "cursor_trigs": 0,
+      "K_local": 11,
+      "K_wide": 44,
+      "K_pair": 44,
+      "bma_mix": true,
+      "holo_hit": 0,
+      "holo_tot": 0,
+      "n_sh_probes": 8,
+      "n_cls_views": 16
+    },
+    "splits": {
+      "val": {
+        "num_tokens": 19999,
+        "bpt": 3.125239,
+        "ppl": 8.7255,
+        "top1": 0.239412,
+        "top5": 0.681784,
+        "max_prob_sum_err": 8.882e-16,
+        "min_prob": 9.712e-11,
+        "eval_time_s": 0.2137,
+        "tok_per_s": 93601.2,
+        "scored_count": 6000,
+        "scored_bpt": 2.899542,
+        "scored_ppl": 7.4619,
+        "scored_top1": 0.183333,
+        "scored_top5": 0.779333,
+        "subtasks": {
+          "verb": {
+            "count": 2000,
+            "bpt": 2.191357,
+            "ppl": 4.5673,
+            "top1": 0.241,
+            "top5": 1.0
+          },
+          "obj": {
+            "count": 2000,
+            "bpt": 4.339465,
+            "ppl": 20.2446,
+            "top1": 0.0655,
+            "top5": 0.338
+          },
+          "loc": {
+            "count": 2000,
+            "bpt": 2.167804,
+            "ppl": 4.4934,
+            "top1": 0.2435,
+            "top5": 1.0
+          }
+        },
+        "bpb": 3.125239
+      },
+      "test_id": {
+        "num_tokens": 19999,
+        "bpt": 3.12373,
+        "ppl": 8.7164,
+        "top1": 0.243562,
+        "top5": 0.680734,
+        "max_prob_sum_err": 6.661e-16,
+        "min_prob": 9.659e-11,
+        "eval_time_s": 0.2253,
+        "tok_per_s": 88757.2,
+        "scored_count": 6000,
+        "scored_bpt": 2.907182,
+        "scored_ppl": 7.5015,
+        "scored_top1": 0.190667,
+        "scored_top5": 0.775333,
+        "subtasks": {
+          "verb": {
+            "count": 2000,
+            "bpt": 2.187898,
+            "ppl": 4.5564,
+            "top1": 0.255,
+            "top5": 1.0
+          },
+          "obj": {
+            "count": 2000,
+            "bpt": 4.373573,
+            "ppl": 20.7289,
+            "top1": 0.069,
+            "top5": 0.326
+          },
+          "loc": {
+            "count": 2000,
+            "bpt": 2.160075,
+            "ppl": 4.4694,
+            "top1": 0.248,
+            "top5": 1.0
+          }
+        },
+        "bpb": 3.12373
+      },
+      "test_ood": {
+        "num_tokens": 29999,
+        "bpt": 4.485325,
+        "ppl": 22.3984,
+        "top1": 0.226974,
+        "top5": 0.611954,
+        "max_prob_sum_err": 6.661e-16,
+        "min_prob": 1.623e-10,
+        "eval_time_s": 0.3373,
+        "tok_per_s": 88948.5,
+        "scored_count": 9000,
+        "scored_bpt": 3.166345,
+        "scored_ppl": 8.9777,
+        "scored_top1": 0.166222,
+        "scored_top5": 0.688667,
+        "subtasks": {
+          "verb": {
+            "count": 3000,
+            "bpt": 2.195116,
+            "ppl": 4.5793,
+            "top1": 0.25,
+            "top5": 1.0
+          },
+          "obj": {
+            "count": 3000,
+            "bpt": 5.144811,
+            "ppl": 35.3787,
+            "top1": 0.000333,
+            "top5": 0.066
+          },
+          "loc": {
+            "count": 3000,
+            "bpt": 2.159109,
+            "ppl": 4.4664,
+            "top1": 0.248333,
+            "top5": 1.0
+          }
+        },
+        "bpb": 4.485325
+      }
+    },
+    "disk_state_bytes": 921122,
+    "wall_time_s": 2.2969,
+    "peak_rss_mb": 6294.98,
+    "bench": "svo_comp",
+    "vocab_size": 201,
+    "extra_args": [
+      "--bma-mix",
+      "--min-exact",
+      "2",
+      "--min-cls",
+      "2",
+      "--min-sh",
+      "2",
+      "--max-entries",
+      "20000"
+    ]
+  },
+  {
+    "mode": "hdc_sdm",
+    "purity_tier": "Tier 2 (Pure Weightless Discrete/Count, 0 float weights, 0 backprop)",
+    "train_time_s": 5.5372,
+    "state_bytes": 2106148,
+    "causality_ok": true,
+    "roundtrip_ok": true,
+    "diag": {
+      "stack_pairs": 0,
+      "mux_latches": 6,
+      "cursor_trigs": 0,
+      "K_local": 24,
+      "K_wide": 145,
+      "K_pair": 145,
+      "bma_mix": true,
+      "holo_hit": 0,
+      "holo_tot": 0,
+      "n_sh_probes": 8,
+      "n_cls_views": 16
+    },
+    "splits": {
+      "val": {
+        "num_tokens": 22557,
+        "bpt": 5.253474,
+        "ppl": 38.1464,
+        "top1": 0.192845,
+        "top5": 0.298577,
+        "max_prob_sum_err": 4.219e-15,
+        "min_prob": 1e-12,
+        "eval_time_s": 0.6689,
+        "tok_per_s": 33723.2,
+        "scored_count": 2000,
+        "scored_bpt": 0.000698,
+        "scored_ppl": 1.0005,
+        "scored_top1": 1.0,
+        "scored_top5": 1.0,
+        "bpb": 5.253474
+      },
+      "test_id": {
+        "num_tokens": 22314,
+        "bpt": 5.252673,
+        "ppl": 38.1252,
+        "top1": 0.19481,
+        "top5": 0.300574,
+        "max_prob_sum_err": 4.108e-15,
+        "min_prob": 1e-12,
+        "eval_time_s": 0.4153,
+        "tok_per_s": 53730.3,
+        "scored_count": 2000,
+        "scored_bpt": 0.000698,
+        "scored_ppl": 1.0005,
+        "scored_top1": 1.0,
+        "scored_top5": 1.0,
+        "bpb": 5.252673
+      },
+      "test_ood": {
+        "num_tokens": 73686,
+        "bpt": 6.792197,
+        "ppl": 110.8294,
+        "top1": 0.089583,
+        "top5": 0.182192,
+        "max_prob_sum_err": 4.219e-15,
+        "min_prob": 1e-12,
+        "eval_time_s": 1.3351,
+        "tok_per_s": 55189.5,
+        "scored_count": 3200,
+        "scored_bpt": 0.000721,
+        "scored_ppl": 1.0005,
+        "scored_top1": 1.0,
+        "scored_top5": 1.0,
+        "bpb": 6.792197
+      }
+    },
+    "disk_state_bytes": 2106148,
+    "wall_time_s": 7.9927,
+    "peak_rss_mb": 6294.98,
+    "bench": "induction_ood",
+    "vocab_size": 162,
+    "extra_args": [
+      "--bma-mix",
+      "--min-exact",
+      "2",
+      "--min-cls",
+      "2",
+      "--min-sh",
+      "2",
+      "--max-entries",
+      "20000"
+    ]
+  },
+  {
+    "mode": "hdc_sdm",
+    "purity_tier": "Tier 2 (Pure Weightless Discrete/Count, 0 float weights, 0 backprop)",
+    "train_time_s": 0.6059,
+    "state_bytes": 738626,
+    "causality_ok": true,
+    "roundtrip_ok": true,
+    "diag": {
+      "stack_pairs": 4,
+      "mux_latches": 2,
+      "cursor_trigs": 0,
+      "K_local": 15,
+      "K_wide": 18,
+      "K_pair": 18,
+      "bma_mix": true,
+      "holo_hit": 0,
+      "holo_tot": 0,
+      "n_sh_probes": 8,
+      "n_cls_views": 16
+    },
+    "splits": {
+      "val": {
+        "num_tokens": 14136,
+        "bpt": 2.839641,
+        "ppl": 7.1584,
+        "top1": 0.38547,
+        "top5": 0.791737,
+        "max_prob_sum_err": 6.661e-16,
+        "min_prob": 6.37e-09,
+        "eval_time_s": 0.078,
+        "tok_per_s": 181345.2,
+        "scored_count": 4497,
+        "scored_bpt": 0.930872,
+        "scored_ppl": 1.9064,
+        "scored_top1": 0.835668,
+        "scored_top5": 0.917056,
+        "subtasks": {
+          "dyck4_close": {
+            "count": 3997,
+            "bpt": 0.517755,
+            "ppl": 1.4317,
+            "top1": 0.940205,
+            "top5": 0.99975
+          },
+          "sv_agreement": {
+            "count": 500,
+            "bpt": 4.233334,
+            "ppl": 18.8088,
+            "top1": 0.0,
+            "top5": 0.256
+          }
+        },
+        "bpb": 2.839641
+      },
+      "test_id": {
+        "num_tokens": 14141,
+        "bpt": 2.846041,
+        "ppl": 7.1902,
+        "top1": 0.384485,
+        "top5": 0.787851,
+        "max_prob_sum_err": 6.661e-16,
+        "min_prob": 2.798e-09,
+        "eval_time_s": 0.0774,
+        "tok_per_s": 182699.3,
+        "scored_count": 4477,
+        "scored_bpt": 0.948728,
+        "scored_ppl": 1.9302,
+        "scored_top1": 0.834264,
+        "scored_top5": 0.911101,
+        "subtasks": {
+          "dyck4_close": {
+            "count": 3977,
+            "bpt": 0.527096,
+            "ppl": 1.441,
+            "top1": 0.93915,
+            "top5": 0.998743
+          },
+          "sv_agreement": {
+            "count": 500,
+            "bpt": 4.302389,
+            "ppl": 19.731,
+            "top1": 0.0,
+            "top5": 0.214
+          }
+        },
+        "bpb": 2.846041
+      },
+      "test_ood": {
+        "num_tokens": 53664,
+        "bpt": 3.173725,
+        "ppl": 9.0237,
+        "top1": 0.364863,
+        "top5": 0.844514,
+        "max_prob_sum_err": 6.661e-16,
+        "min_prob": 2.178e-09,
+        "eval_time_s": 0.3416,
+        "tok_per_s": 157090.3,
+        "scored_count": 17684,
+        "scored_bpt": 0.917428,
+        "scored_ppl": 1.8887,
+        "scored_top1": 0.84387,
+        "scored_top5": 0.949163,
+        "subtasks": {
+          "dyck4_close": {
+            "count": 16884,
+            "bpt": 0.760776,
+            "ppl": 1.6944,
+            "top1": 0.883677,
+            "top5": 0.982469
+          },
+          "sv_agreement": {
+            "count": 800,
+            "bpt": 4.223567,
+            "ppl": 18.6819,
+            "top1": 0.00375,
+            "top5": 0.24625
+          }
+        },
+        "bpb": 3.173725
+      }
+    },
+    "disk_state_bytes": 738626,
+    "wall_time_s": 1.1122,
+    "peak_rss_mb": 6294.98,
+    "bench": "syntax_ood",
+    "vocab_size": 43,
+    "extra_args": [
+      "--bma-mix",
+      "--min-exact",
+      "2",
+      "--min-cls",
+      "2",
+      "--min-sh",
+      "2",
+      "--max-entries",
+      "20000"
+    ]
+  },
+  {
+    "mode": "hdc_sdm",
+    "purity_tier": "Tier 2 (Pure Weightless Discrete/Count, 0 float weights, 0 backprop)",
+    "train_time_s": 0.9758,
+    "state_bytes": 523693,
+    "causality_ok": true,
+    "roundtrip_ok": true,
+    "diag": {
+      "stack_pairs": 0,
+      "mux_latches": 6,
+      "cursor_trigs": 2,
+      "K_local": 19,
+      "K_wide": 26,
+      "K_pair": 26,
+      "bma_mix": true,
+      "holo_hit": 0,
+      "holo_tot": 0,
+      "n_sh_probes": 8,
+      "n_cls_views": 16
+    },
+    "splits": {
+      "val": {
+        "num_tokens": 9823,
+        "bpt": 0.771484,
+        "ppl": 1.707,
+        "top1": 0.766772,
+        "top5": 0.94635,
+        "max_prob_sum_err": 8.882e-16,
+        "min_prob": 1e-12,
+        "eval_time_s": 0.0528,
+        "tok_per_s": 185904.9,
+        "scored_count": 4192,
+        "scored_bpt": 0.252654,
+        "scored_ppl": 1.1914,
+        "scored_top1": 0.871183,
+        "scored_top5": 1.0,
+        "subtasks": {
+          "heldout_tag_seen_stem": {
+            "count": 4192,
+            "bpt": 0.252654,
+            "ppl": 1.1914,
+            "top1": 0.871183,
+            "top5": 1.0
+          }
+        },
+        "bpb": 0.771484
+      },
+      "test_id": {
+        "num_tokens": 13255,
+        "bpt": 0.797632,
+        "ppl": 1.7382,
+        "top1": 0.770426,
+        "top5": 0.942135,
+        "max_prob_sum_err": 2.22e-16,
+        "min_prob": 1e-12,
+        "eval_time_s": 0.0715,
+        "tok_per_s": 185496.8,
+        "scored_count": 5704,
+        "scored_bpt": 0.301583,
+        "scored_ppl": 1.2325,
+        "scored_top1": 0.859046,
+        "scored_top5": 1.0,
+        "subtasks": {
+          "heldout_tag_seen_stem": {
+            "count": 5704,
+            "bpt": 0.301583,
+            "ppl": 1.2325,
+            "top1": 0.859046,
+            "top5": 1.0
+          }
+        },
+        "bpb": 0.797632
+      },
+      "test_ood": {
+        "num_tokens": 20967,
+        "bpt": 1.936355,
+        "ppl": 3.8274,
+        "top1": 0.66123,
+        "top5": 0.88024,
+        "max_prob_sum_err": 2.22e-16,
+        "min_prob": 1e-12,
+        "eval_time_s": 0.1224,
+        "tok_per_s": 171311.1,
+        "scored_count": 9224,
+        "scored_bpt": 0.358089,
+        "scored_ppl": 1.2817,
+        "scored_top1": 0.849523,
+        "scored_top5": 0.998265,
+        "subtasks": {
+          "heldout_tag_seen_stem": {
+            "count": 3208,
+            "bpt": 0.301893,
+            "ppl": 1.2328,
+            "top1": 0.860349,
+            "top5": 1.0
+          },
+          "novel_stem": {
+            "count": 6016,
+            "bpt": 0.388054,
+            "ppl": 1.3086,
+            "top1": 0.84375,
+            "top5": 0.99734
+          }
+        },
+        "bpb": 1.936355
+      }
+    },
+    "disk_state_bytes": 523693,
+    "wall_time_s": 1.2303,
+    "peak_rss_mb": 6294.98,
+    "bench": "morph_ood",
+    "vocab_size": 29,
+    "extra_args": [
+      "--bma-mix",
+      "--min-exact",
+      "2",
+      "--min-cls",
+      "2",
+      "--min-sh",
+      "2",
+      "--max-entries",
+      "20000"
+    ]
+  }
+]

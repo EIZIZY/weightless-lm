@@ -1,0 +1,133 @@
+{
+  "gpu": "Tesla T4",
+  "vram_gb": 14.56,
+  "cuda": "13.0",
+  "torch": "2.14.1+cu130",
+  "cpu": "2x Intel Xeon @ 2.00GHz",
+  "ram_gb": 12.0,
+  "disk_gb": 113.0,
+  "gpp": "13.3.0",
+  "date": "2026-12-29",
+  "wt103_meta": {
+    "splits": {
+      "byte_train_10m": {
+        "file": "byte_train_10m.bin",
+        "num_tokens": 10000000,
+        "num_bytes": 10000000,
+        "sha256": "acfbb8f04873e5870b7dd1c1fea2874f807fa8cebb0d20623ea3bf58a7654ad3"
+      },
+      "byte_train_50m": {
+        "file": "byte_train_50m.bin",
+        "num_tokens": 50000000,
+        "num_bytes": 50000000,
+        "sha256": "3a965476d77cd0ff4aa89f3b5834993489cbc790c5aff561c9ad8c71a510ae53"
+      },
+      "byte_train_200m": {
+        "file": "byte_train_200m.bin",
+        "num_tokens": 200000000,
+        "num_bytes": 200000000,
+        "sha256": "11b4d9bb5d24c521622fd905c6ca8499646de03aa730e4143d4f9a6430841ad8"
+      },
+      "byte_val": {
+        "file": "byte_val.bin",
+        "num_tokens": 102400,
+        "num_bytes": 102400,
+        "sha256": "2955a37580fca05075c6bcc995f8495756848d96215e152c3d12d7e8220a4709"
+      },
+      "byte_test_id": {
+        "file": "byte_test_id.bin",
+        "num_tokens": 102400,
+        "num_bytes": 102400,
+        "sha256": "bf8e312377f82abaeeaac450f5fa31a1948caf628aafa5df0ab37b2b75e5e364"
+      },
+      "byte_ood_ts": {
+        "file": "byte_ood_ts.bin",
+        "num_tokens": 102400,
+        "num_bytes": 102400,
+        "sha256": "f151ed9118965f240f6c2801a22b4864b835fd4ae6e30ce3cbdc51c13c4d91e6"
+      },
+      "byte_ood_sh": {
+        "file": "byte_ood_sh.bin",
+        "num_tokens": 102400,
+        "num_bytes": 102400,
+        "sha256": "6461c9c8f29194ca3711e11677c8b5a217049324adabf921a4d9abd67ec8b89b"
+      },
+      "byte_ood_al": {
+        "file": "byte_ood_al.bin",
+        "num_tokens": 102400,
+        "num_bytes": 102400,
+        "sha256": "84c82dd5b75177b34fca06573d3cebece0f1fb9e2b978f3581712e1c7d780f7a"
+      },
+      "bpe_train_10m": {
+        "file": "bpe_train_10m.bin",
+        "num_tokens": 2812623,
+        "num_bytes": 10000000,
+        "bytes_per_token": 3.5554,
+        "sha256": "2ca08f5db77b70add4cd68ff7cf9e53dd417971b00cb249dbfd5f8cab4aff58b"
+      },
+      "bpe_train_50m": {
+        "file": "bpe_train_50m.bin",
+        "num_tokens": 14227796,
+        "num_bytes": 50000000,
+        "bytes_per_token": 3.51425,
+        "sha256": "affb9a0ebfad59707964e49a45d0fac50b26bc36a567b88c8e8512a691ab4bc1"
+      },
+      "bpe_val": {
+        "file": "bpe_val.bin",
+        "num_tokens": 29785,
+        "num_bytes": 102400,
+        "bytes_per_token": 3.43797,
+        "sha256": "32fd8497d3db1be4ea559ebf3c2da7a81976489e58d8026dee56dab5fab1bdfe"
+      },
+      "bpe_test_id": {
+        "file": "bpe_test_id.bin",
+        "num_tokens": 29036,
+        "num_bytes": 102400,
+        "bytes_per_token": 3.52666,
+        "sha256": "b0fbb35bbcc84f195e429c8d933b9bd879879c629e3ef8ea74bd5a929d0df5cc"
+      },
+      "bpe_ood_ts": {
+        "file": "bpe_ood_ts.bin",
+        "num_tokens": 33427,
+        "num_bytes": 102400,
+        "bytes_per_token": 3.06339,
+        "sha256": "62061a4a72b016da0c205b2d12f90b2f09162b59af04efe4d2dfe66d8d509344"
+      },
+      "bpe_ood_sh": {
+        "file": "bpe_ood_sh.bin",
+        "num_tokens": 42633,
+        "num_bytes": 102400,
+        "bytes_per_token": 2.4019,
+        "sha256": "e31233b97be16b4d29046c544fe563431273c0ea6d269415c8fa45d9d458cc22"
+      },
+      "long_ood_g128": {
+        "num_tokens": 33000,
+        "num_scored": 800,
+        "sha256": "0ff4f88cde4c8e9d3b5bc1ef46df1d3ba64c16059ce072505d490f0f38bbbba2"
+      },
+      "long_ood_g256": {
+        "num_tokens": 58600,
+        "num_scored": 800,
+        "sha256": "ff3ea112d04888c8ad073ac6d5d1ebc2463912c0dc242b74b8c581004c025cf8"
+      },
+      "long_ood_g512": {
+        "num_tokens": 109800,
+        "num_scored": 800,
+        "sha256": "75e7fd5f250c560789b708ad194589d6a0044a3b4a6815a24db8a6fe80020b99"
+      },
+      "long_ood_g1024": {
+        "num_tokens": 106100,
+        "num_scored": 400,
+        "sha256": "43a0cd9027231f94417a75fd185a7e42c2f099d4dcf905698138eb3ed6ee0e0c"
+      },
+      "long_ood_g2048": {
+        "num_tokens": 208500,
+        "num_scored": 400,
+        "sha256": "6e97ff98d7e39c79224c3b25c3cabb78438499d6c49853f8a9b9d07662eea88c"
+      }
+    },
+    "created": "2026-12-29",
+    "source": "Salesforce/wikitext wikitext-103-raw-v1",
+    "bpe_vocab_size": 4096
+  }
+}

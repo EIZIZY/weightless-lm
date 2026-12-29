@@ -1,0 +1,711 @@
+[
+  {
+    "mode": "bpac_t1",
+    "purity_tier": "Tier 1 (Pure Boolean LUT Circuit, 0 floats, 0 counters at inference)",
+    "train_time_s": 4.5651,
+    "state_bytes": 263876,
+    "causality_ok": true,
+    "roundtrip_ok": true,
+    "diag": {
+      "n_internal_nodes": 200,
+      "n_l1": 64,
+      "n_l2": 127,
+      "lut": 4,
+      "dyn_pins": true,
+      "stack_pairs": 0,
+      "latch_active": true,
+      "bpac_passes": 4
+    },
+    "splits": {
+      "val": {
+        "num_tokens": 19999,
+        "bpt": 3.839373,
+        "ppl": 14.3142,
+        "top1": 0.229361,
+        "top5": 0.60023,
+        "max_prob_sum_err": 8.882e-16,
+        "min_prob": 1e-12,
+        "eval_time_s": 1.785,
+        "tok_per_s": 11204.0,
+        "scored_count": 6000,
+        "scored_bpt": 4.204461,
+        "scored_ppl": 18.4361,
+        "scored_top1": 0.150333,
+        "scored_top5": 0.503167,
+        "subtasks": {
+          "verb": {
+            "count": 2000,
+            "bpt": 3.915146,
+            "ppl": 15.0861,
+            "top1": 0.201,
+            "top5": 0.682
+          },
+          "obj": {
+            "count": 2000,
+            "bpt": 4.975969,
+            "ppl": 31.4714,
+            "top1": 0.0755,
+            "top5": 0.312
+          },
+          "loc": {
+            "count": 2000,
+            "bpt": 3.722268,
+            "ppl": 13.1982,
+            "top1": 0.1745,
+            "top5": 0.5155
+          }
+        },
+        "bpb": 3.839373
+      },
+      "test_id": {
+        "num_tokens": 19999,
+        "bpt": 3.841863,
+        "ppl": 14.3389,
+        "top1": 0.229661,
+        "top5": 0.60138,
+        "max_prob_sum_err": 8.882e-16,
+        "min_prob": 1e-12,
+        "eval_time_s": 1.7464,
+        "tok_per_s": 11451.4,
+        "scored_count": 6000,
+        "scored_bpt": 4.208989,
+        "scored_ppl": 18.4941,
+        "scored_top1": 0.146833,
+        "scored_top5": 0.505667,
+        "subtasks": {
+          "verb": {
+            "count": 2000,
+            "bpt": 3.923126,
+            "ppl": 15.1698,
+            "top1": 0.186,
+            "top5": 0.6835
+          },
+          "obj": {
+            "count": 2000,
+            "bpt": 4.975927,
+            "ppl": 31.4705,
+            "top1": 0.083,
+            "top5": 0.3185
+          },
+          "loc": {
+            "count": 2000,
+            "bpt": 3.727916,
+            "ppl": 13.25,
+            "top1": 0.1715,
+            "top5": 0.515
+          }
+        },
+        "bpb": 3.841863
+      },
+      "test_ood": {
+        "num_tokens": 29999,
+        "bpt": 4.218911,
+        "ppl": 18.6217,
+        "top1": 0.218041,
+        "top5": 0.558485,
+        "max_prob_sum_err": 8.882e-16,
+        "min_prob": 1e-12,
+        "eval_time_s": 2.5571,
+        "tok_per_s": 11731.7,
+        "scored_count": 9000,
+        "scored_bpt": 4.217726,
+        "scored_ppl": 18.6064,
+        "scored_top1": 0.143,
+        "scored_top5": 0.499778,
+        "subtasks": {
+          "verb": {
+            "count": 3000,
+            "bpt": 3.963295,
+            "ppl": 15.5981,
+            "top1": 0.185333,
+            "top5": 0.66
+          },
+          "obj": {
+            "count": 3000,
+            "bpt": 4.976259,
+            "ppl": 31.4777,
+            "top1": 0.071333,
+            "top5": 0.318
+          },
+          "loc": {
+            "count": 3000,
+            "bpt": 3.713623,
+            "ppl": 13.1193,
+            "top1": 0.172333,
+            "top5": 0.521333
+          }
+        },
+        "bpb": 4.218911
+      }
+    },
+    "disk_state_bytes": 263876,
+    "wall_time_s": 10.6844,
+    "peak_rss_mb": 88.14,
+    "bench": "svo_comp",
+    "vocab_size": 201,
+    "extra_args": [
+      "--lut4",
+      "--bpac-dyn",
+      "--n-l1",
+      "64",
+      "--n-l2",
+      "127",
+      "--bpac-passes",
+      "4",
+      "--trials",
+      "16",
+      "--max-samples",
+      "16000"
+    ]
+  },
+  {
+    "mode": "bpac_t1",
+    "purity_tier": "Tier 1 (Pure Boolean LUT Circuit, 0 floats, 0 counters at inference)",
+    "train_time_s": 7.846,
+    "state_bytes": 212435,
+    "causality_ok": true,
+    "roundtrip_ok": true,
+    "diag": {
+      "n_internal_nodes": 161,
+      "n_l1": 64,
+      "n_l2": 127,
+      "lut": 4,
+      "dyn_pins": true,
+      "stack_pairs": 0,
+      "latch_active": true,
+      "bpac_passes": 4
+    },
+    "splits": {
+      "val": {
+        "num_tokens": 22557,
+        "bpt": 5.045622,
+        "ppl": 33.0281,
+        "top1": 0.170235,
+        "top5": 0.288159,
+        "max_prob_sum_err": 1.11e-15,
+        "min_prob": 1.131e-08,
+        "eval_time_s": 2.1098,
+        "tok_per_s": 10691.6,
+        "scored_count": 2000,
+        "scored_bpt": 3.086639,
+        "scored_ppl": 8.4951,
+        "scored_top1": 0.794,
+        "scored_top5": 0.9625,
+        "bpb": 5.045622
+      },
+      "test_id": {
+        "num_tokens": 22314,
+        "bpt": 5.056998,
+        "ppl": 33.2896,
+        "top1": 0.17182,
+        "top5": 0.286905,
+        "max_prob_sum_err": 8.882e-16,
+        "min_prob": 1.103e-08,
+        "eval_time_s": 2.1533,
+        "tok_per_s": 10362.6,
+        "scored_count": 2000,
+        "scored_bpt": 3.115666,
+        "scored_ppl": 8.6678,
+        "scored_top1": 0.789,
+        "scored_top5": 0.958,
+        "bpb": 5.056998
+      },
+      "test_ood": {
+        "num_tokens": 73686,
+        "bpt": 5.370889,
+        "ppl": 41.3808,
+        "top1": 0.078753,
+        "top5": 0.183291,
+        "max_prob_sum_err": 1.11e-15,
+        "min_prob": 1.075e-08,
+        "eval_time_s": 7.1361,
+        "tok_per_s": 10325.9,
+        "scored_count": 3200,
+        "scored_bpt": 3.337187,
+        "scored_ppl": 10.1063,
+        "scored_top1": 0.709688,
+        "scored_top5": 0.945312,
+        "bpb": 5.370889
+      }
+    },
+    "disk_state_bytes": 212435,
+    "wall_time_s": 19.2724,
+    "peak_rss_mb": 113.4,
+    "bench": "induction_ood",
+    "vocab_size": 162,
+    "extra_args": [
+      "--lut4",
+      "--bpac-dyn",
+      "--n-l1",
+      "64",
+      "--n-l2",
+      "127",
+      "--bpac-passes",
+      "4",
+      "--trials",
+      "16",
+      "--max-samples",
+      "16000"
+    ]
+  },
+  {
+    "mode": "bpac_t1",
+    "purity_tier": "Tier 1 (Pure Boolean LUT Circuit, 0 floats, 0 counters at inference)",
+    "train_time_s": 2.8596,
+    "state_bytes": 53610,
+    "causality_ok": true,
+    "roundtrip_ok": true,
+    "diag": {
+      "n_internal_nodes": 42,
+      "n_l1": 64,
+      "n_l2": 127,
+      "lut": 4,
+      "dyn_pins": true,
+      "stack_pairs": 4,
+      "latch_active": true,
+      "bpac_passes": 4
+    },
+    "splits": {
+      "val": {
+        "num_tokens": 14136,
+        "bpt": 3.124849,
+        "ppl": 8.7231,
+        "top1": 0.4074,
+        "top5": 0.813596,
+        "max_prob_sum_err": 5.551e-16,
+        "min_prob": 5.509e-10,
+        "eval_time_s": 0.2926,
+        "tok_per_s": 48304.3,
+        "scored_count": 4497,
+        "scored_bpt": 1.023926,
+        "scored_ppl": 2.0334,
+        "scored_top1": 0.890816,
+        "scored_top5": 0.920169,
+        "subtasks": {
+          "dyck4_close": {
+            "count": 3997,
+            "bpt": 0.709798,
+            "ppl": 1.6356,
+            "top1": 1.0,
+            "top5": 1.0
+          },
+          "sv_agreement": {
+            "count": 500,
+            "bpt": 3.535068,
+            "ppl": 11.5921,
+            "top1": 0.018,
+            "top5": 0.282
+          }
+        },
+        "bpb": 3.124849
+      },
+      "test_id": {
+        "num_tokens": 14141,
+        "bpt": 3.13314,
+        "ppl": 8.7734,
+        "top1": 0.404144,
+        "top5": 0.811965,
+        "max_prob_sum_err": 4.441e-16,
+        "min_prob": 5.568e-10,
+        "eval_time_s": 0.2986,
+        "tok_per_s": 47354.4,
+        "scored_count": 4477,
+        "scored_bpt": 1.038028,
+        "scored_ppl": 2.0534,
+        "scored_top1": 0.891669,
+        "scored_top5": 0.921153,
+        "subtasks": {
+          "dyck4_close": {
+            "count": 3977,
+            "bpt": 0.718304,
+            "ppl": 1.6452,
+            "top1": 1.0,
+            "top5": 1.0
+          },
+          "sv_agreement": {
+            "count": 500,
+            "bpt": 3.581109,
+            "ppl": 11.968,
+            "top1": 0.03,
+            "top5": 0.294
+          }
+        },
+        "bpb": 3.13314
+      },
+      "test_ood": {
+        "num_tokens": 53664,
+        "bpt": 2.827399,
+        "ppl": 7.0979,
+        "top1": 0.395349,
+        "top5": 0.859422,
+        "max_prob_sum_err": 5.551e-16,
+        "min_prob": 4.431e-10,
+        "eval_time_s": 1.0738,
+        "tok_per_s": 49977.1,
+        "scored_count": 17684,
+        "scored_bpt": 0.869831,
+        "scored_ppl": 1.8274,
+        "scored_top1": 0.956401,
+        "scored_top5": 0.967541,
+        "subtasks": {
+          "dyck4_close": {
+            "count": 16884,
+            "bpt": 0.744322,
+            "ppl": 1.6752,
+            "top1": 1.0,
+            "top5": 1.0
+          },
+          "sv_agreement": {
+            "count": 800,
+            "bpt": 3.518698,
+            "ppl": 11.4613,
+            "top1": 0.03625,
+            "top5": 0.2825
+          }
+        },
+        "bpb": 2.827399
+      }
+    },
+    "disk_state_bytes": 53610,
+    "wall_time_s": 4.5322,
+    "peak_rss_mb": 113.4,
+    "bench": "syntax_ood",
+    "vocab_size": 43,
+    "extra_args": [
+      "--lut4",
+      "--bpac-dyn",
+      "--n-l1",
+      "64",
+      "--n-l2",
+      "127",
+      "--bpac-passes",
+      "4",
+      "--trials",
+      "16",
+      "--max-samples",
+      "16000"
+    ]
+  },
+  {
+    "mode": "bpac_t1",
+    "purity_tier": "Tier 1 (Pure Boolean LUT Circuit, 0 floats, 0 counters at inference)",
+    "train_time_s": 4.0055,
+    "state_bytes": 33837,
+    "causality_ok": true,
+    "roundtrip_ok": true,
+    "diag": {
+      "n_internal_nodes": 28,
+      "n_l1": 64,
+      "n_l2": 127,
+      "lut": 4,
+      "dyn_pins": true,
+      "stack_pairs": 0,
+      "latch_active": true,
+      "bpac_passes": 4
+    },
+    "splits": {
+      "val": {
+        "num_tokens": 9823,
+        "bpt": 2.205348,
+        "ppl": 4.6119,
+        "top1": 0.562761,
+        "top5": 0.86043,
+        "max_prob_sum_err": 2.22e-16,
+        "min_prob": 1.473e-11,
+        "eval_time_s": 0.1721,
+        "tok_per_s": 57063.8,
+        "scored_count": 4192,
+        "scored_bpt": 2.128458,
+        "scored_ppl": 4.3725,
+        "scored_top1": 0.618321,
+        "scored_top5": 0.901718,
+        "subtasks": {
+          "heldout_tag_seen_stem": {
+            "count": 4192,
+            "bpt": 2.128458,
+            "ppl": 4.3725,
+            "top1": 0.618321,
+            "top5": 0.901718
+          }
+        },
+        "bpb": 2.205348
+      },
+      "test_id": {
+        "num_tokens": 13255,
+        "bpt": 2.13662,
+        "ppl": 4.3973,
+        "top1": 0.5788,
+        "top5": 0.89355,
+        "max_prob_sum_err": 2.22e-16,
+        "min_prob": 1.473e-11,
+        "eval_time_s": 0.1794,
+        "tok_per_s": 73869.4,
+        "scored_count": 5704,
+        "scored_bpt": 2.063946,
+        "scored_ppl": 4.1813,
+        "scored_top1": 0.657784,
+        "scored_top5": 0.934783,
+        "subtasks": {
+          "heldout_tag_seen_stem": {
+            "count": 5704,
+            "bpt": 2.063946,
+            "ppl": 4.1813,
+            "top1": 0.657784,
+            "top5": 0.934783
+          }
+        },
+        "bpb": 2.13662
+      },
+      "test_ood": {
+        "num_tokens": 20967,
+        "bpt": 2.48544,
+        "ppl": 5.6,
+        "top1": 0.506129,
+        "top5": 0.79897,
+        "max_prob_sum_err": 2.22e-16,
+        "min_prob": 1.473e-11,
+        "eval_time_s": 0.2855,
+        "tok_per_s": 73443.3,
+        "scored_count": 9224,
+        "scored_bpt": 2.459985,
+        "scored_ppl": 5.5021,
+        "scored_top1": 0.535993,
+        "scored_top5": 0.823938,
+        "subtasks": {
+          "heldout_tag_seen_stem": {
+            "count": 3208,
+            "bpt": 2.236039,
+            "ppl": 4.711,
+            "top1": 0.572319,
+            "top5": 0.890274
+          },
+          "novel_stem": {
+            "count": 6016,
+            "bpt": 2.579403,
+            "ppl": 5.9769,
+            "top1": 0.516622,
+            "top5": 0.788564
+          }
+        },
+        "bpb": 2.48544
+      }
+    },
+    "disk_state_bytes": 33837,
+    "wall_time_s": 4.6495,
+    "peak_rss_mb": 113.4,
+    "bench": "morph_ood",
+    "vocab_size": 29,
+    "extra_args": [
+      "--lut4",
+      "--bpac-dyn",
+      "--n-l1",
+      "64",
+      "--n-l2",
+      "127",
+      "--bpac-passes",
+      "4",
+      "--trials",
+      "16",
+      "--max-samples",
+      "16000"
+    ]
+  },
+  {
+    "mode": "bpac_t1",
+    "purity_tier": "Tier 1 (Pure Boolean LUT Circuit, 0 floats, 0 counters at inference)",
+    "train_time_s": 9.0925,
+    "state_bytes": 181066,
+    "causality_ok": true,
+    "roundtrip_ok": true,
+    "diag": {
+      "n_internal_nodes": 255,
+      "n_l1": 64,
+      "n_l2": 127,
+      "lut": 4,
+      "dyn_pins": true,
+      "stack_pairs": 1,
+      "latch_active": true,
+      "bpac_passes": 4
+    },
+    "splits": {
+      "val": {
+        "num_tokens": 102399,
+        "bpt": 3.241211,
+        "ppl": 9.4559,
+        "top1": 0.354877,
+        "top5": 0.710964,
+        "max_prob_sum_err": 3.886e-15,
+        "min_prob": 1e-12,
+        "eval_time_s": 6.8451,
+        "tok_per_s": 14959.4,
+        "bpb": 3.241211
+      },
+      "test_id": {
+        "num_tokens": 102399,
+        "bpt": 3.259786,
+        "ppl": 9.5784,
+        "top1": 0.354613,
+        "top5": 0.707663,
+        "max_prob_sum_err": 3.886e-15,
+        "min_prob": 1e-12,
+        "eval_time_s": 6.9257,
+        "tok_per_s": 14785.3,
+        "bpb": 3.259786
+      },
+      "test_ood": {
+        "num_tokens": 99999,
+        "bpt": 3.796598,
+        "ppl": 13.896,
+        "top1": 0.313143,
+        "top5": 0.659407,
+        "max_prob_sum_err": 3.886e-15,
+        "min_prob": 1e-12,
+        "eval_time_s": 6.7764,
+        "tok_per_s": 14756.9,
+        "bpb": 3.796598
+      },
+      "test_ood_shakespeare": {
+        "num_tokens": 99999,
+        "bpt": 4.816744,
+        "ppl": 28.1828,
+        "top1": 0.244242,
+        "top5": 0.578456,
+        "max_prob_sum_err": 3.442e-15,
+        "min_prob": 1e-12,
+        "eval_time_s": 6.6715,
+        "tok_per_s": 14989.1,
+        "bpb": 4.816744
+      },
+      "test_ood_alice": {
+        "num_tokens": 99999,
+        "bpt": 4.558835,
+        "ppl": 23.5693,
+        "top1": 0.272703,
+        "top5": 0.604996,
+        "max_prob_sum_err": 3.886e-15,
+        "min_prob": 1e-12,
+        "eval_time_s": 6.6402,
+        "tok_per_s": 15059.6,
+        "bpb": 4.558835
+      }
+    },
+    "disk_state_bytes": 181066,
+    "wall_time_s": 42.9689,
+    "peak_rss_mb": 113.4,
+    "bench": "wt2_mini_byte",
+    "vocab_size": 256,
+    "extra_args": [
+      "--lut4",
+      "--bpac-dyn",
+      "--n-l1",
+      "64",
+      "--n-l2",
+      "127",
+      "--bpac-passes",
+      "4",
+      "--trials",
+      "16",
+      "--max-samples",
+      "16000"
+    ]
+  },
+  {
+    "mode": "bpac_t1",
+    "purity_tier": "Tier 1 (Pure Boolean LUT Circuit, 0 floats, 0 counters at inference)",
+    "train_time_s": 9.5755,
+    "state_bytes": 114781,
+    "causality_ok": true,
+    "roundtrip_ok": true,
+    "diag": {
+      "n_internal_nodes": 255,
+      "n_l1": 64,
+      "n_l2": 127,
+      "lut": 4,
+      "dyn_pins": true,
+      "stack_pairs": 0,
+      "latch_active": true,
+      "bpac_passes": 4
+    },
+    "splits": {
+      "val": {
+        "num_tokens": 102399,
+        "bpt": 2.953399,
+        "ppl": 7.7457,
+        "top1": 0.392162,
+        "top5": 0.777888,
+        "max_prob_sum_err": 3.886e-15,
+        "min_prob": 1e-12,
+        "eval_time_s": 4.4199,
+        "tok_per_s": 23167.7,
+        "bpb": 2.953399
+      },
+      "test_id": {
+        "num_tokens": 102399,
+        "bpt": 2.956144,
+        "ppl": 7.7605,
+        "top1": 0.390619,
+        "top5": 0.780105,
+        "max_prob_sum_err": 3.886e-15,
+        "min_prob": 1e-12,
+        "eval_time_s": 4.1093,
+        "tok_per_s": 24919.1,
+        "bpb": 2.956144
+      },
+      "test_ood": {
+        "num_tokens": 99999,
+        "bpt": 5.25153,
+        "ppl": 38.095,
+        "top1": 0.267833,
+        "top5": 0.582956,
+        "max_prob_sum_err": 3.886e-15,
+        "min_prob": 1e-12,
+        "eval_time_s": 4.4374,
+        "tok_per_s": 22535.6,
+        "bpb": 5.25153
+      },
+      "test_ood_shakespeare": {
+        "num_tokens": 99999,
+        "bpt": 4.120422,
+        "ppl": 17.3928,
+        "top1": 0.279023,
+        "top5": 0.617436,
+        "max_prob_sum_err": 3.664e-15,
+        "min_prob": 1e-12,
+        "eval_time_s": 4.5141,
+        "tok_per_s": 22152.8,
+        "bpb": 4.120422
+      },
+      "test_ood_alice": {
+        "num_tokens": 99999,
+        "bpt": 3.764368,
+        "ppl": 13.589,
+        "top1": 0.314713,
+        "top5": 0.675057,
+        "max_prob_sum_err": 3.664e-15,
+        "min_prob": 1e-12,
+        "eval_time_s": 4.3785,
+        "tok_per_s": 22838.7,
+        "bpb": 3.764368
+      }
+    },
+    "disk_state_bytes": 114781,
+    "wall_time_s": 31.4575,
+    "peak_rss_mb": 113.4,
+    "bench": "ts_byte",
+    "vocab_size": 256,
+    "extra_args": [
+      "--lut4",
+      "--bpac-dyn",
+      "--n-l1",
+      "64",
+      "--n-l2",
+      "127",
+      "--bpac-passes",
+      "4",
+      "--trials",
+      "16",
+      "--max-samples",
+      "16000"
+    ]
+  }
+]

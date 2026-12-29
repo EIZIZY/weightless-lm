@@ -1,0 +1,1012 @@
+[
+  {
+    "tag": "wt103_10m_tx_0.5m",
+    "arch": "tx_0.5m_byte",
+    "params": 467808,
+    "state_bytes_fp32": 1871232,
+    "state_bytes_fp16": 935616,
+    "train_split": "byte_train_10m",
+    "train_tokens": 10000000,
+    "tokens_seen": 24576000,
+    "epochs": 2.46,
+    "ctx_len": 256,
+    "steps": 1500,
+    "best_step": 1500,
+    "bs": 64,
+    "lr": 0.003,
+    "train_time_s": 47.19,
+    "peak_vram_mb": 520.9,
+    "adj_bpb_fp16_test_id": 75.0824,
+    "adj_bpb_fp32_test_id": 148.1781,
+    "val_curve": [
+      {
+        "step": 300,
+        "tok_seen": 4915200,
+        "val_bpb": 2.464957,
+        "val_bpt": 2.464957,
+        "tr_bpb": 2.6181,
+        "t_s": 10.8
+      },
+      {
+        "step": 600,
+        "tok_seen": 9830400,
+        "val_bpb": 2.195,
+        "val_bpt": 2.195,
+        "tr_bpb": 2.3434,
+        "t_s": 19.8
+      },
+      {
+        "step": 900,
+        "tok_seen": 14745600,
+        "val_bpb": 2.084204,
+        "val_bpt": 2.084204,
+        "tr_bpb": 2.1774,
+        "t_s": 28.9
+      },
+      {
+        "step": 1200,
+        "tok_seen": 19660800,
+        "val_bpb": 2.03403,
+        "val_bpt": 2.03403,
+        "tr_bpb": 2.1797,
+        "t_s": 38.0
+      },
+      {
+        "step": 1500,
+        "tok_seen": 24576000,
+        "val_bpb": 2.003123,
+        "val_bpt": 2.003123,
+        "tr_bpb": 2.0763,
+        "t_s": 47.2
+      }
+    ],
+    "splits": {
+      "val": {
+        "num_tokens": 102399,
+        "bpt": 2.003123,
+        "bpb": 2.003123,
+        "ppl": 4.0087,
+        "top1": 0.58898,
+        "eval_time_s": 0.128,
+        "tok_per_s": 799762.3,
+        "nll_bits_total": 205117.81
+      },
+      "test_id": {
+        "num_tokens": 102399,
+        "bpt": 1.986719,
+        "bpb": 1.986719,
+        "ppl": 3.9633,
+        "top1": 0.596363,
+        "eval_time_s": 0.1263,
+        "tok_per_s": 810524.3,
+        "nll_bits_total": 203438.0
+      },
+      "ood_ts": {
+        "num_tokens": 102399,
+        "bpt": 3.213395,
+        "bpb": 3.213395,
+        "ppl": 9.2753,
+        "top1": 0.487358,
+        "eval_time_s": 0.1236,
+        "tok_per_s": 828233.2,
+        "nll_bits_total": 329048.48
+      },
+      "ood_sh": {
+        "num_tokens": 102399,
+        "bpt": 4.53483,
+        "bpb": 4.53483,
+        "ppl": 23.1803,
+        "top1": 0.391947,
+        "eval_time_s": 0.1235,
+        "tok_per_s": 829031.7,
+        "nll_bits_total": 464362.03
+      },
+      "ood_al": {
+        "num_tokens": 102399,
+        "bpt": 3.967044,
+        "bpb": 3.967044,
+        "ppl": 15.6386,
+        "top1": 0.461255,
+        "eval_time_s": 0.123,
+        "tok_per_s": 832643.6,
+        "nll_bits_total": 406221.32
+      }
+    }
+  },
+  {
+    "tag": "wt103_10m_tx_2m",
+    "arch": "tx_2m_byte",
+    "params": 1901600,
+    "state_bytes_fp32": 7606400,
+    "state_bytes_fp16": 3803200,
+    "train_split": "byte_train_10m",
+    "train_tokens": 10000000,
+    "tokens_seen": 24576000,
+    "epochs": 2.46,
+    "ctx_len": 256,
+    "steps": 1500,
+    "best_step": 1500,
+    "bs": 64,
+    "lr": 0.002,
+    "train_time_s": 111.67,
+    "peak_vram_mb": 1087.3,
+    "adj_bpb_fp16_test_id": 298.9532,
+    "adj_bpb_fp32_test_id": 596.0811,
+    "val_curve": [
+      {
+        "step": 300,
+        "tok_seen": 4915200,
+        "val_bpb": 2.254943,
+        "val_bpt": 2.254943,
+        "tr_bpb": 2.3686,
+        "t_s": 21.8
+      },
+      {
+        "step": 600,
+        "tok_seen": 9830400,
+        "val_bpb": 2.031196,
+        "val_bpt": 2.031196,
+        "tr_bpb": 2.119,
+        "t_s": 44.1
+      },
+      {
+        "step": 900,
+        "tok_seen": 14745600,
+        "val_bpb": 1.936043,
+        "val_bpt": 1.936043,
+        "tr_bpb": 1.968,
+        "t_s": 66.9
+      },
+      {
+        "step": 1200,
+        "tok_seen": 19660800,
+        "val_bpb": 1.875597,
+        "val_bpt": 1.875597,
+        "tr_bpb": 1.9559,
+        "t_s": 89.3
+      },
+      {
+        "step": 1500,
+        "tok_seen": 24576000,
+        "val_bpb": 1.848195,
+        "val_bpt": 1.848195,
+        "tr_bpb": 1.866,
+        "t_s": 111.7
+      }
+    ],
+    "splits": {
+      "val": {
+        "num_tokens": 102399,
+        "bpt": 1.848195,
+        "bpb": 1.848195,
+        "ppl": 3.6005,
+        "top1": 0.619098,
+        "eval_time_s": 0.2635,
+        "tok_per_s": 388661.8,
+        "nll_bits_total": 189253.32
+      },
+      "test_id": {
+        "num_tokens": 102399,
+        "bpt": 1.825329,
+        "bpb": 1.825329,
+        "ppl": 3.5439,
+        "top1": 0.624059,
+        "eval_time_s": 0.2654,
+        "tok_per_s": 385772.6,
+        "nll_bits_total": 186911.88
+      },
+      "ood_ts": {
+        "num_tokens": 102399,
+        "bpt": 3.11985,
+        "bpb": 3.11985,
+        "ppl": 8.693,
+        "top1": 0.511089,
+        "eval_time_s": 0.2681,
+        "tok_per_s": 381993.9,
+        "nll_bits_total": 319469.56
+      },
+      "ood_sh": {
+        "num_tokens": 102399,
+        "bpt": 4.569328,
+        "bpb": 4.569328,
+        "ppl": 23.7413,
+        "top1": 0.406986,
+        "eval_time_s": 0.2614,
+        "tok_per_s": 391735.0,
+        "nll_bits_total": 467894.64
+      },
+      "ood_al": {
+        "num_tokens": 102399,
+        "bpt": 3.940846,
+        "bpb": 3.940846,
+        "ppl": 15.3572,
+        "top1": 0.482329,
+        "eval_time_s": 0.2619,
+        "tok_per_s": 391004.2,
+        "nll_bits_total": 403538.71
+      }
+    }
+  },
+  {
+    "tag": "wt103_10m_tx_10m",
+    "arch": "tx_10m_byte",
+    "params": 10245440,
+    "state_bytes_fp32": 40981760,
+    "state_bytes_fp16": 20490880,
+    "train_split": "byte_train_10m",
+    "train_tokens": 10000000,
+    "tokens_seen": 14745600,
+    "epochs": 1.47,
+    "ctx_len": 256,
+    "steps": 1800,
+    "best_step": 1800,
+    "bs": 32,
+    "lr": 0.0012,
+    "train_time_s": 200.69,
+    "peak_vram_mb": 1506.9,
+    "adj_bpb_fp16_test_id": 1602.7101,
+    "adj_bpb_fp32_test_id": 3203.5757,
+    "val_curve": [
+      {
+        "step": 300,
+        "tok_seen": 2457600,
+        "val_bpb": 2.483922,
+        "val_bpt": 2.483922,
+        "tr_bpb": 2.637,
+        "t_s": 33.7
+      },
+      {
+        "step": 600,
+        "tok_seen": 4915200,
+        "val_bpb": 2.148397,
+        "val_bpt": 2.148397,
+        "tr_bpb": 2.2603,
+        "t_s": 67.3
+      },
+      {
+        "step": 900,
+        "tok_seen": 7372800,
+        "val_bpb": 2.019925,
+        "val_bpt": 2.019925,
+        "tr_bpb": 2.1389,
+        "t_s": 100.6
+      },
+      {
+        "step": 1200,
+        "tok_seen": 9830400,
+        "val_bpb": 1.934549,
+        "val_bpt": 1.934549,
+        "tr_bpb": 2.0077,
+        "t_s": 134.2
+      },
+      {
+        "step": 1500,
+        "tok_seen": 12288000,
+        "val_bpb": 1.882506,
+        "val_bpt": 1.882506,
+        "tr_bpb": 1.8623,
+        "t_s": 167.4
+      },
+      {
+        "step": 1800,
+        "tok_seen": 14745600,
+        "val_bpb": 1.859567,
+        "val_bpt": 1.859567,
+        "tr_bpb": 1.8693,
+        "t_s": 200.6
+      }
+    ],
+    "splits": {
+      "val": {
+        "num_tokens": 102399,
+        "bpt": 1.859567,
+        "bpb": 1.859567,
+        "ppl": 3.629,
+        "top1": 0.618688,
+        "eval_time_s": 0.7668,
+        "tok_per_s": 133544.0,
+        "nll_bits_total": 190417.77
+      },
+      "test_id": {
+        "num_tokens": 102399,
+        "bpt": 1.844473,
+        "bpb": 1.844473,
+        "ppl": 3.5912,
+        "top1": 0.623356,
+        "eval_time_s": 0.7702,
+        "tok_per_s": 132943.5,
+        "nll_bits_total": 188872.14
+      },
+      "ood_ts": {
+        "num_tokens": 102399,
+        "bpt": 3.108772,
+        "bpb": 3.108772,
+        "ppl": 8.6265,
+        "top1": 0.500767,
+        "eval_time_s": 0.7583,
+        "tok_per_s": 135040.1,
+        "nll_bits_total": 318335.16
+      },
+      "ood_sh": {
+        "num_tokens": 102399,
+        "bpt": 4.566131,
+        "bpb": 4.566131,
+        "ppl": 23.6888,
+        "top1": 0.402377,
+        "eval_time_s": 0.7597,
+        "tok_per_s": 134782.2,
+        "nll_bits_total": 467567.28
+      },
+      "ood_al": {
+        "num_tokens": 102399,
+        "bpt": 3.881157,
+        "bpb": 3.881157,
+        "ppl": 14.7348,
+        "top1": 0.480395,
+        "eval_time_s": 0.7202,
+        "tok_per_s": 142180.3,
+        "nll_bits_total": 397426.59
+      }
+    }
+  },
+  {
+    "tag": "wt103_50m_bpe_tx_2m",
+    "arch": "tx_2m_bpe",
+    "params": 2557632,
+    "state_bytes_fp32": 10230528,
+    "state_bytes_fp16": 5115264,
+    "train_split": "bpe_train_50m",
+    "train_tokens": 14227796,
+    "tokens_seen": 29491200,
+    "epochs": 2.07,
+    "ctx_len": 256,
+    "steps": 1800,
+    "best_step": 1800,
+    "bs": 64,
+    "lr": 0.002,
+    "train_time_s": 128.44,
+    "peak_vram_mb": 1666.1,
+    "adj_bpb_fp16_test_id": 411.51,
+    "adj_bpb_fp32_test_id": 821.463,
+    "val_curve": [
+      {
+        "step": 300,
+        "tok_seen": 4915200,
+        "val_bpb": 1.9304,
+        "val_bpt": 6.636658,
+        "tr_bpb": 2.0136,
+        "t_s": 21.4
+      },
+      {
+        "step": 600,
+        "tok_seen": 9830400,
+        "val_bpb": 1.736714,
+        "val_bpt": 5.97077,
+        "tr_bpb": 1.8645,
+        "t_s": 42.9
+      },
+      {
+        "step": 900,
+        "tok_seen": 14745600,
+        "val_bpb": 1.652376,
+        "val_bpt": 5.680819,
+        "tr_bpb": 1.8064,
+        "t_s": 64.3
+      },
+      {
+        "step": 1200,
+        "tok_seen": 19660800,
+        "val_bpb": 1.60786,
+        "val_bpt": 5.527774,
+        "tr_bpb": 1.7326,
+        "t_s": 85.8
+      },
+      {
+        "step": 1500,
+        "tok_seen": 24576000,
+        "val_bpb": 1.577839,
+        "val_bpt": 5.424564,
+        "tr_bpb": 1.7306,
+        "t_s": 107.2
+      },
+      {
+        "step": 1800,
+        "tok_seen": 29491200,
+        "val_bpb": 1.563952,
+        "val_bpt": 5.376819,
+        "tr_bpb": 1.6835,
+        "t_s": 128.4
+      }
+    ],
+    "splits": {
+      "val": {
+        "num_tokens": 29784,
+        "bpt": 5.376819,
+        "bpb": 1.563952,
+        "ppl": 41.5512,
+        "top1": 0.305265,
+        "eval_time_s": 0.082,
+        "tok_per_s": 363038.1,
+        "nll_bits_total": 160143.19
+      },
+      "test_id": {
+        "num_tokens": 29035,
+        "bpt": 5.352613,
+        "bpb": 1.517757,
+        "ppl": 40.8599,
+        "top1": 0.305218,
+        "eval_time_s": 0.0808,
+        "tok_per_s": 359384.0,
+        "nll_bits_total": 155413.11
+      },
+      "ood_ts": {
+        "num_tokens": 33426,
+        "bpt": 9.846801,
+        "bpb": 3.214348,
+        "ppl": 920.8364,
+        "top1": 0.117453,
+        "eval_time_s": 0.0977,
+        "tok_per_s": 342240.6,
+        "nll_bits_total": 329139.17
+      },
+      "ood_sh": {
+        "num_tokens": 42632,
+        "bpt": 13.005235,
+        "bpb": 5.414561,
+        "ppl": 8221.7802,
+        "top1": 0.063919,
+        "eval_time_s": 0.1149,
+        "tok_per_s": 370974.5,
+        "nll_bits_total": 554439.18
+      }
+    }
+  },
+  {
+    "tag": "wt103_50m_bpe_tx_12m",
+    "arch": "tx_12m_bpe",
+    "params": 12194688,
+    "state_bytes_fp32": 48778752,
+    "state_bytes_fp16": 24389376,
+    "train_split": "bpe_train_50m",
+    "train_tokens": 14227796,
+    "tokens_seen": 19660800,
+    "epochs": 1.38,
+    "ctx_len": 256,
+    "steps": 2400,
+    "best_step": 2400,
+    "bs": 32,
+    "lr": 0.001,
+    "train_time_s": 243.43,
+    "peak_vram_mb": 1767.2,
+    "adj_bpb_fp16_test_id": 1956.1376,
+    "adj_bpb_fp32_test_id": 3910.7775,
+    "val_curve": [
+      {
+        "step": 400,
+        "tok_seen": 3276800,
+        "val_bpb": 2.07324,
+        "val_bpt": 7.127737,
+        "tr_bpb": 2.15,
+        "t_s": 40.3
+      },
+      {
+        "step": 800,
+        "tok_seen": 6553600,
+        "val_bpb": 1.785421,
+        "val_bpt": 6.138224,
+        "tr_bpb": 1.851,
+        "t_s": 80.9
+      },
+      {
+        "step": 1200,
+        "tok_seen": 9830400,
+        "val_bpb": 1.664507,
+        "val_bpt": 5.722525,
+        "tr_bpb": 1.7601,
+        "t_s": 121.5
+      },
+      {
+        "step": 1600,
+        "tok_seen": 13107200,
+        "val_bpb": 1.562711,
+        "val_bpt": 5.372553,
+        "tr_bpb": 1.6802,
+        "t_s": 162.1
+      },
+      {
+        "step": 2000,
+        "tok_seen": 16384000,
+        "val_bpb": 1.509378,
+        "val_bpt": 5.189198,
+        "tr_bpb": 1.6373,
+        "t_s": 202.8
+      },
+      {
+        "step": 2400,
+        "tok_seen": 19660800,
+        "val_bpb": 1.488176,
+        "val_bpt": 5.116304,
+        "tr_bpb": 1.6174,
+        "t_s": 243.4
+      }
+    ],
+    "splits": {
+      "val": {
+        "num_tokens": 29784,
+        "bpt": 5.116304,
+        "bpb": 1.488176,
+        "ppl": 34.6865,
+        "top1": 0.343339,
+        "eval_time_s": 0.2139,
+        "tok_per_s": 139264.3,
+        "nll_bits_total": 152383.99
+      },
+      "test_id": {
+        "num_tokens": 29035,
+        "bpt": 5.149032,
+        "bpb": 1.460031,
+        "ppl": 35.4824,
+        "top1": 0.32943,
+        "eval_time_s": 0.2083,
+        "tok_per_s": 139379.7,
+        "nll_bits_total": 149502.15
+      },
+      "ood_ts": {
+        "num_tokens": 33426,
+        "bpt": 9.168001,
+        "bpb": 2.992763,
+        "ppl": 575.2322,
+        "top1": 0.150003,
+        "eval_time_s": 0.2475,
+        "tok_per_s": 135049.7,
+        "nll_bits_total": 306449.59
+      },
+      "ood_sh": {
+        "num_tokens": 42632,
+        "bpt": 12.458308,
+        "bpb": 5.186855,
+        "ppl": 5627.6154,
+        "top1": 0.077547,
+        "eval_time_s": 0.3067,
+        "tok_per_s": 139005.7,
+        "nll_bits_total": 531122.59
+      }
+    }
+  },
+  {
+    "tag": "wt103_50m_bpe_tx_30m",
+    "arch": "tx_30m_bpe",
+    "params": 27795968,
+    "state_bytes_fp32": 111183872,
+    "state_bytes_fp16": 55591936,
+    "train_split": "bpe_train_50m",
+    "train_tokens": 14227796,
+    "tokens_seen": 19660800,
+    "epochs": 1.38,
+    "ctx_len": 256,
+    "steps": 2400,
+    "best_step": 2400,
+    "bs": 32,
+    "lr": 0.0007,
+    "train_time_s": 448.87,
+    "peak_vram_mb": 2825.2,
+    "adj_bpb_fp16_test_id": 4456.7625,
+    "adj_bpb_fp32_test_id": 8912.072,
+    "val_curve": [
+      {
+        "step": 400,
+        "tok_seen": 3276800,
+        "val_bpb": 2.07234,
+        "val_bpt": 7.124643,
+        "tr_bpb": 2.1448,
+        "t_s": 74.5
+      },
+      {
+        "step": 800,
+        "tok_seen": 6553600,
+        "val_bpb": 1.769169,
+        "val_bpt": 6.082349,
+        "tr_bpb": 1.8259,
+        "t_s": 149.3
+      },
+      {
+        "step": 1200,
+        "tok_seen": 9830400,
+        "val_bpb": 1.612305,
+        "val_bpt": 5.543057,
+        "tr_bpb": 1.7141,
+        "t_s": 224.2
+      },
+      {
+        "step": 1600,
+        "tok_seen": 13107200,
+        "val_bpb": 1.503406,
+        "val_bpt": 5.168665,
+        "tr_bpb": 1.6327,
+        "t_s": 299.0
+      },
+      {
+        "step": 2000,
+        "tok_seen": 16384000,
+        "val_bpb": 1.456313,
+        "val_bpt": 5.006761,
+        "tr_bpb": 1.5793,
+        "t_s": 373.9
+      },
+      {
+        "step": 2400,
+        "tok_seen": 19660800,
+        "val_bpb": 1.434416,
+        "val_bpt": 4.931479,
+        "tr_bpb": 1.5587,
+        "t_s": 448.8
+      }
+    ],
+    "splits": {
+      "val": {
+        "num_tokens": 29784,
+        "bpt": 4.931479,
+        "bpb": 1.434416,
+        "ppl": 30.5157,
+        "top1": 0.361973,
+        "eval_time_s": 0.4005,
+        "tok_per_s": 74371.4,
+        "nll_bits_total": 146879.17
+      },
+      "test_id": {
+        "num_tokens": 29035,
+        "bpt": 4.995688,
+        "bpb": 1.416549,
+        "ppl": 31.9045,
+        "top1": 0.347753,
+        "eval_time_s": 0.3875,
+        "tok_per_s": 74934.9,
+        "nll_bits_total": 145049.81
+      },
+      "ood_ts": {
+        "num_tokens": 33426,
+        "bpt": 8.990134,
+        "bpb": 2.934701,
+        "ppl": 508.5106,
+        "top1": 0.162059,
+        "eval_time_s": 0.4592,
+        "tok_per_s": 72785.0,
+        "nll_bits_total": 300504.22
+      },
+      "ood_sh": {
+        "num_tokens": 42632,
+        "bpt": 12.003371,
+        "bpb": 4.997448,
+        "ppl": 4105.583,
+        "top1": 0.091786,
+        "eval_time_s": 0.5702,
+        "tok_per_s": 74767.0,
+        "nll_bits_total": 511727.73
+      }
+    }
+  },
+  {
+    "tag": "wt103_50m_tx_10m",
+    "arch": "tx_10m_byte",
+    "params": 10245440,
+    "state_bytes_fp32": 40981760,
+    "state_bytes_fp16": 20490880,
+    "train_split": "byte_train_50m",
+    "train_tokens": 50000000,
+    "tokens_seen": 32768000,
+    "epochs": 0.66,
+    "ctx_len": 256,
+    "steps": 4000,
+    "best_step": 4000,
+    "bs": 32,
+    "lr": 0.001,
+    "train_time_s": 438.66,
+    "peak_vram_mb": 1824.1,
+    "adj_bpb_fp16_test_id": 1602.5313,
+    "adj_bpb_fp32_test_id": 3203.3969,
+    "val_curve": [
+      {
+        "step": 800,
+        "tok_seen": 6553600,
+        "val_bpb": 2.027362,
+        "val_bpt": 2.027362,
+        "tr_bpb": 2.1789,
+        "t_s": 87.7
+      },
+      {
+        "step": 1600,
+        "tok_seen": 13107200,
+        "val_bpb": 1.854569,
+        "val_bpt": 1.854569,
+        "tr_bpb": 1.9116,
+        "t_s": 175.5
+      },
+      {
+        "step": 2400,
+        "tok_seen": 19660800,
+        "val_bpb": 1.775512,
+        "val_bpt": 1.775512,
+        "tr_bpb": 1.859,
+        "t_s": 263.0
+      },
+      {
+        "step": 3200,
+        "tok_seen": 26214400,
+        "val_bpb": 1.719937,
+        "val_bpt": 1.719937,
+        "tr_bpb": 1.8023,
+        "t_s": 350.5
+      },
+      {
+        "step": 4000,
+        "tok_seen": 32768000,
+        "val_bpb": 1.689067,
+        "val_bpt": 1.689067,
+        "tr_bpb": 1.7862,
+        "t_s": 438.6
+      }
+    ],
+    "splits": {
+      "val": {
+        "num_tokens": 102399,
+        "bpt": 1.689067,
+        "bpb": 1.689067,
+        "ppl": 3.2245,
+        "top1": 0.650006,
+        "eval_time_s": 0.7371,
+        "tok_per_s": 138912.9,
+        "nll_bits_total": 172958.8
+      },
+      "test_id": {
+        "num_tokens": 102399,
+        "bpt": 1.665672,
+        "bpb": 1.665672,
+        "ppl": 3.1726,
+        "top1": 0.655602,
+        "eval_time_s": 0.733,
+        "tok_per_s": 139694.5,
+        "nll_bits_total": 170563.19
+      },
+      "ood_ts": {
+        "num_tokens": 102399,
+        "bpt": 3.022419,
+        "bpb": 3.022419,
+        "ppl": 8.1253,
+        "top1": 0.53355,
+        "eval_time_s": 0.736,
+        "tok_per_s": 139122.4,
+        "nll_bits_total": 309492.67
+      },
+      "ood_sh": {
+        "num_tokens": 102399,
+        "bpt": 4.565651,
+        "bpb": 4.565651,
+        "ppl": 23.6809,
+        "top1": 0.427192,
+        "eval_time_s": 0.7405,
+        "tok_per_s": 138278.0,
+        "nll_bits_total": 467518.1
+      },
+      "ood_al": {
+        "num_tokens": 102399,
+        "bpt": 3.874695,
+        "bpb": 3.874695,
+        "ppl": 14.669,
+        "top1": 0.504116,
+        "eval_time_s": 0.7311,
+        "tok_per_s": 140056.6,
+        "nll_bits_total": 396764.88
+      }
+    }
+  },
+  {
+    "tag": "wt103_50m_bpe_tx_65m",
+    "arch": "tx_65m_bpe",
+    "params": 62111360,
+    "state_bytes_fp32": 248445440,
+    "state_bytes_fp16": 124222720,
+    "train_split": "bpe_train_50m",
+    "train_tokens": 14227796,
+    "tokens_seen": 19660800,
+    "epochs": 1.38,
+    "ctx_len": 256,
+    "steps": 2400,
+    "best_step": 2400,
+    "bs": 32,
+    "lr": 0.0005,
+    "train_time_s": 873.98,
+    "peak_vram_mb": 4935.1,
+    "adj_bpb_fp16_test_id": 9957.0159,
+    "adj_bpb_fp32_test_id": 19912.6083,
+    "val_curve": [
+      {
+        "step": 600,
+        "tok_seen": 4915200,
+        "val_bpb": 1.894762,
+        "val_bpt": 6.514134,
+        "tr_bpb": 1.988,
+        "t_s": 218.6
+      },
+      {
+        "step": 1200,
+        "tok_seen": 9830400,
+        "val_bpb": 1.593408,
+        "val_bpt": 5.478087,
+        "tr_bpb": 1.6859,
+        "t_s": 437.6
+      },
+      {
+        "step": 1800,
+        "tok_seen": 14745600,
+        "val_bpb": 1.450939,
+        "val_bpt": 4.988286,
+        "tr_bpb": 1.5805,
+        "t_s": 655.8
+      },
+      {
+        "step": 2400,
+        "tok_seen": 19660800,
+        "val_bpb": 1.409202,
+        "val_bpt": 4.844794,
+        "tr_bpb": 1.523,
+        "t_s": 873.8
+      }
+    ],
+    "splits": {
+      "val": {
+        "num_tokens": 29784,
+        "bpt": 4.844794,
+        "bpb": 1.409202,
+        "ppl": 28.7361,
+        "top1": 0.367177,
+        "eval_time_s": 0.82,
+        "tok_per_s": 36320.0,
+        "nll_bits_total": 144297.36
+      },
+      "test_id": {
+        "num_tokens": 29035,
+        "bpt": 4.893762,
+        "bpb": 1.387648,
+        "ppl": 29.7282,
+        "top1": 0.357534,
+        "eval_time_s": 0.8035,
+        "tok_per_s": 36137.5,
+        "nll_bits_total": 142090.38
+      },
+      "ood_ts": {
+        "num_tokens": 33426,
+        "bpt": 8.688764,
+        "bpb": 2.836323,
+        "ppl": 412.6469,
+        "top1": 0.17259,
+        "eval_time_s": 0.9626,
+        "tok_per_s": 34723.9,
+        "nll_bits_total": 290430.63
+      },
+      "ood_sh": {
+        "num_tokens": 42632,
+        "bpt": 11.509951,
+        "bpb": 4.792019,
+        "ppl": 2916.3563,
+        "top1": 0.098987,
+        "eval_time_s": 1.1507,
+        "tok_per_s": 37050.2,
+        "nll_bits_total": 490692.24
+      }
+    }
+  },
+  {
+    "tag": "wt103_50m_tx_10m_65mb",
+    "arch": "tx_10m_byte",
+    "params": 10245440,
+    "state_bytes_fp32": 40981760,
+    "state_bytes_fp16": 20490880,
+    "train_split": "byte_train_50m",
+    "train_tokens": 50000000,
+    "tokens_seen": 65536000,
+    "epochs": 1.31,
+    "ctx_len": 256,
+    "steps": 8000,
+    "best_step": 8000,
+    "bs": 32,
+    "lr": 0.001,
+    "train_time_s": 875.22,
+    "peak_vram_mb": 1816.9,
+    "adj_bpb_fp16_test_id": 1602.4242,
+    "adj_bpb_fp32_test_id": 3203.2898,
+    "val_curve": [
+      {
+        "step": 1600,
+        "tok_seen": 13107200,
+        "val_bpb": 1.861539,
+        "val_bpt": 1.861539,
+        "tr_bpb": 1.9416,
+        "t_s": 175.6
+      },
+      {
+        "step": 3200,
+        "tok_seen": 26214400,
+        "val_bpb": 1.755414,
+        "val_bpt": 1.755414,
+        "tr_bpb": 1.8317,
+        "t_s": 350.8
+      },
+      {
+        "step": 4800,
+        "tok_seen": 39321600,
+        "val_bpb": 1.66031,
+        "val_bpt": 1.66031,
+        "tr_bpb": 1.7492,
+        "t_s": 525.6
+      },
+      {
+        "step": 6400,
+        "tok_seen": 52428800,
+        "val_bpb": 1.607938,
+        "val_bpt": 1.607938,
+        "tr_bpb": 1.7186,
+        "t_s": 700.5
+      },
+      {
+        "step": 8000,
+        "tok_seen": 65536000,
+        "val_bpb": 1.585739,
+        "val_bpt": 1.585739,
+        "tr_bpb": 1.6801,
+        "t_s": 875.2
+      }
+    ],
+    "splits": {
+      "val": {
+        "num_tokens": 102399,
+        "bpt": 1.585739,
+        "bpb": 1.585739,
+        "ppl": 3.0016,
+        "top1": 0.669948,
+        "eval_time_s": 0.7747,
+        "tok_per_s": 132181.5,
+        "nll_bits_total": 162378.14
+      },
+      "test_id": {
+        "num_tokens": 102399,
+        "bpt": 1.558527,
+        "bpb": 1.558527,
+        "ppl": 2.9455,
+        "top1": 0.677985,
+        "eval_time_s": 0.7776,
+        "tok_per_s": 131686.9,
+        "nll_bits_total": 159591.57
+      },
+      "ood_ts": {
+        "num_tokens": 102399,
+        "bpt": 2.964932,
+        "bpb": 2.964932,
+        "ppl": 7.8079,
+        "top1": 0.556587,
+        "eval_time_s": 0.7399,
+        "tok_per_s": 138395.9,
+        "nll_bits_total": 303606.05
+      },
+      "ood_sh": {
+        "num_tokens": 102399,
+        "bpt": 4.655339,
+        "bpb": 4.655339,
+        "ppl": 25.1998,
+        "top1": 0.439272,
+        "eval_time_s": 0.7243,
+        "tok_per_s": 141383.3,
+        "nll_bits_total": 476702.05
+      },
+      "ood_al": {
+        "num_tokens": 102399,
+        "bpt": 3.911165,
+        "bpb": 3.911165,
+        "ppl": 15.0445,
+        "top1": 0.520503,
+        "eval_time_s": 0.7239,
+        "tok_per_s": 141459.4,
+        "nll_bits_total": 400499.4
+      }
+    }
+  }
+]

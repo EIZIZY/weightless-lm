@@ -1,0 +1,55 @@
+{
+  "family": "comp_ood",
+  "vocab_size": 201,
+  "unit": "token",
+  "bytes_per_token": 1.0,
+  "reset_on_eos": true,
+  "eos_id": 200,
+  "oracle_bpt_scored": 2.3333333333333335,
+  "subtasks": {
+    "1": "verb",
+    "2": "obj",
+    "3": "loc"
+  },
+  "description": "Held-out relational tuples: c_v=(c_s+c_m)%8, c_o=(3c_s+c_m)%8, c_l=(c_o+c_m)%4. Each subj holds out 1 modifier class in OOD.",
+  "anti_cheat": "Verified 0 overlap on both (subj, verb_class) and (subj, obj_class) between train and test_ood.",
+  "name": "svo_comp",
+  "splits": {
+    "train": {
+      "file": "train.npy",
+      "num_tokens": 160000,
+      "sha256": "b271e629b5474be40177768ca1e8e463c60954116ce552c0d679c97e862738bd",
+      "eval_mask": "train_mask.npy",
+      "num_scored": 48000,
+      "mask_sha256": "2333fedec327434a115d315d5937655f6691cec5b0bf0706ecae450d4c92c6ee",
+      "subtask_file": "train_subtask.npy"
+    },
+    "val": {
+      "file": "val.npy",
+      "num_tokens": 20000,
+      "sha256": "0bc887d80ce8c1f2bafc140f19753d550d760bdd92ec16e05b1be85205d97b55",
+      "eval_mask": "val_mask.npy",
+      "num_scored": 6000,
+      "mask_sha256": "3b95a03703a61b7f81a2b035a59836d3a41f2386c8afd1475b092199bcc64133",
+      "subtask_file": "val_subtask.npy"
+    },
+    "test_id": {
+      "file": "test_id.npy",
+      "num_tokens": 20000,
+      "sha256": "08d5899440dfc7c7570334c48d92aaf8d21cac5c6dafa981f5ce72372ee35d7d",
+      "eval_mask": "test_id_mask.npy",
+      "num_scored": 6000,
+      "mask_sha256": "3b95a03703a61b7f81a2b035a59836d3a41f2386c8afd1475b092199bcc64133",
+      "subtask_file": "test_id_subtask.npy"
+    },
+    "test_ood": {
+      "file": "test_ood.npy",
+      "num_tokens": 30000,
+      "sha256": "2e8ecf053aa02cf26c768398df423620f0632c149a9e7e5b8b512c5cc78892ff",
+      "eval_mask": "test_ood_mask.npy",
+      "num_scored": 9000,
+      "mask_sha256": "480bbefe04ed4b9629f248b990511c1eb08517dd1dfa7a601656c42a643c27d4",
+      "subtask_file": "test_ood_subtask.npy"
+    }
+  }
+}
